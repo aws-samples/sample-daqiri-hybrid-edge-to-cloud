@@ -1,0 +1,109 @@
+{
+  "run_id": "d1-1793797577",
+  "data": "synthetic spectra (instrument/spectra.py)",
+  "source": "DAQIRI UDP RX",
+  "windows": 40,
+  "local": 30,
+  "escalated": 10,
+  "escalation_rate": 0.25,
+  "per_class": {
+    "0": {
+      "windows": 8,
+      "local": 8,
+      "escalated": 0,
+      "local_correct": 8,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "1": {
+      "windows": 8,
+      "local": 8,
+      "escalated": 0,
+      "local_correct": 8,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "2": {
+      "windows": 7,
+      "local": 7,
+      "escalated": 0,
+      "local_correct": 7,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "3": {
+      "windows": 7,
+      "local": 7,
+      "escalated": 0,
+      "local_correct": 7,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "4": {
+      "windows": 10,
+      "local": 0,
+      "escalated": 10,
+      "local_correct": 0,
+      "local_accuracy": null,
+      "edge_correct_rate": 0.0
+    }
+  },
+  "gate_latency_ms": {
+    "p50": 111.71,
+    "p95": 113.58,
+    "max": 113.842,
+    "warmup_excluded_ms": 773.65
+  },
+  "model_id_before": "clf-1793797598-e77d076c",
+  "model_id_after": "clf-1793797598-e77d076c",
+  "model_reply": {
+    "result": "no_update",
+    "model_id": "clf-1793797598-e77d076c"
+  },
+  "pull_first": {
+    "result": "applied",
+    "model_id": "clf-1793797598-e77d076c",
+    "sha256": "942d4012268d4e3ae163c01f25bf53d85192f3d82f016f9d643c6ab8dfdcee32"
+  },
+  "device": "cuda",
+  "elapsed_s": 4.512,
+  "gate_engine": "decider",
+  "gate_thresholds": {
+    "confidence_gate": 0.448,
+    "match_gate": 0.5,
+    "library": {
+      "signature-A": [
+        0.1,
+        0.18
+      ],
+      "signature-B": [
+        0.379,
+        0.498,
+        0.619
+      ],
+      "signature-C": [
+        0.799,
+        0.898
+      ],
+      "signature-D": [
+        0.15,
+        0.498,
+        0.848
+      ]
+    },
+    "model_load_s": 31.0
+  },
+  "decisions_log": "/work/out/d1-1793797577/d1-1793797577_decisions.jsonl",
+  "bootstrap_local": false,
+  "daqiri_rx": {
+    "packets": 1280,
+    "bytes": 2631680,
+    "bad_datagrams": 0,
+    "duplicates": 0,
+    "partial_windows": 0,
+    "missing_windows": 0,
+    "bursts": 40,
+    "first_packet_s": 0.026,
+    "rx_elapsed_s": 4.374
+  }
+}

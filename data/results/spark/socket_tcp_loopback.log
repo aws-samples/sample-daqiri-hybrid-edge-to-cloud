@@ -1,0 +1,28 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 13.1.0
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+NVIDIA GB10
+[INFO] /workspace/daqiri/src/../include/daqiri/common.h:1912: Finished reading DAQIRI configuration
+[INFO] /workspace/daqiri/src/engines/socket/daqiri_socket_engine.cpp:225: tcp RX queue port=0 queue=0 capacity=4096 packets
+[INFO] /workspace/daqiri/src/engines/socket/daqiri_socket_engine.cpp:225: tcp RX queue port=1 queue=0 capacity=4096 packets
+[INFO] /workspace/daqiri/src/engines/socket/daqiri_socket_engine.cpp:1318: TCP server listening on 127.0.0.1:6001 (port=0)
+[INFO] /workspace/daqiri/src/engines/socket/daqiri_socket_engine.cpp:99: TCP RX I/O thread for port 1 pinned to CPU 7
+[INFO] /workspace/daqiri/src/engines/socket/daqiri_socket_engine.cpp:1257: Connected TCP client 127.0.0.1:6001 on port 1
+[INFO] /workspace/daqiri/src/engines/socket/daqiri_socket_engine.cpp:255: Socket engine initialized for protocol 'tcp'
+[INFO] /workspace/daqiri/src/engines/socket/daqiri_socket_engine.cpp:99: TCP RX I/O thread for port 0 pinned to CPU 8
+[INFO] /workspace/daqiri/src/engines/socket/daqiri_socket_engine.cpp:1457: Accepted TCP connection from 127.0.0.1:6002 mapped to port=0 queue=0 conn_id=2
+[INFO] /workspace/daqiri/src/engines/socket/daqiri_socket_engine.cpp:643: Socket engine stats: tx_pkts=2000 tx_bytes=2048000 rx_pkts=1604 rx_bytes=2048000
+Server complete: sent_packets=1000 recv_packets=930 sent_bytes=1024000 recv_bytes=1024000 max_rx_burst=1 seconds=10.0166
+Client complete: sent_packets=1000 recv_packets=674 sent_bytes=1024000 recv_bytes=1024000 max_rx_burst=1 seconds=10.0166

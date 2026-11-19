@@ -1,0 +1,616 @@
+{
+  "windows_per_case": 40,
+  "seed": 11,
+  "modes": {
+    "without_floor": {
+      "model_id": "clf-1794498663-5af4d520",
+      "window_floor_k": 0.0,
+      "similarity_threshold": 0.8,
+      "confidence_gate": 0.9,
+      "window_similarity_floor": {},
+      "cases": {
+        "known A": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.934,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "known B": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.935,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "known C": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.931,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "known D": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.935,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "shipped novel compound": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.142,
+          "mean_window_similarity": null,
+          "mean_confidence": 0.621,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.005": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.93,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.010": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.92,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.020": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.879,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.030": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.828,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.050": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.731,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.080": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.702,
+          "mean_window_similarity": null,
+          "mean_confidence": 0.991,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.120": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.746,
+          "mean_window_similarity": null,
+          "mean_confidence": 0.962,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.005": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.927,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.010": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.918,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.020": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.875,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.030": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.821,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.050": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.725,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.080": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.693,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.120": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.741,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.005": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.931,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.010": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.92,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.020": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.884,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.030": {
+          "local_as_known": 38,
+          "escalated": 2,
+          "escalation_reasons": {
+            "unknown": 2
+          },
+          "windows": 40,
+          "mean_similarity": 0.824,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.050": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.718,
+          "mean_window_similarity": null,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.080": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.638,
+          "mean_window_similarity": null,
+          "mean_confidence": 0.999,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.120": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.622,
+          "mean_window_similarity": null,
+          "mean_confidence": 0.995,
+          "spectra_below_confidence_gate": 0
+        }
+      }
+    },
+    "with_floor": {
+      "model_id": "clf-1794498760-5af4d520",
+      "window_floor_k": 6.0,
+      "similarity_threshold": 0.8,
+      "confidence_gate": 0.9,
+      "window_similarity_floor": {
+        "0": 0.9811,
+        "1": 0.9897,
+        "2": 0.9886,
+        "3": 0.9896
+      },
+      "cases": {
+        "known A": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.934,
+          "mean_window_similarity": 0.9977,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "known B": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.935,
+          "mean_window_similarity": 0.9977,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "known C": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.931,
+          "mean_window_similarity": 0.9978,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "known D": {
+          "local_as_known": 40,
+          "escalated": 0,
+          "escalation_reasons": {},
+          "windows": 40,
+          "mean_similarity": 0.935,
+          "mean_window_similarity": 0.998,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "shipped novel compound": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.142,
+          "mean_window_similarity": 0.1487,
+          "mean_confidence": 0.621,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.005": {
+          "local_as_known": 37,
+          "escalated": 3,
+          "escalation_reasons": {
+            "near_miss": 3
+          },
+          "windows": 40,
+          "mean_similarity": 0.93,
+          "mean_window_similarity": 0.9938,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.010": {
+          "local_as_known": 1,
+          "escalated": 39,
+          "escalation_reasons": {
+            "near_miss": 39
+          },
+          "windows": 40,
+          "mean_similarity": 0.92,
+          "mean_window_similarity": 0.982,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.020": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "near_miss": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.879,
+          "mean_window_similarity": 0.9386,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.030": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "near_miss": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.828,
+          "mean_window_similarity": 0.8833,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.050": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.731,
+          "mean_window_similarity": 0.7762,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.080": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.702,
+          "mean_window_similarity": 0.7365,
+          "mean_confidence": 0.991,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 0 +0.120": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.746,
+          "mean_window_similarity": 0.7752,
+          "mean_confidence": 0.962,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.005": {
+          "local_as_known": 29,
+          "escalated": 11,
+          "escalation_reasons": {
+            "near_miss": 11
+          },
+          "windows": 40,
+          "mean_similarity": 0.927,
+          "mean_window_similarity": 0.9915,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.010": {
+          "local_as_known": 1,
+          "escalated": 39,
+          "escalation_reasons": {
+            "near_miss": 39
+          },
+          "windows": 40,
+          "mean_similarity": 0.918,
+          "mean_window_similarity": 0.9789,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.020": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "near_miss": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.875,
+          "mean_window_similarity": 0.9338,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.030": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "near_miss": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.821,
+          "mean_window_similarity": 0.8743,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.050": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.725,
+          "mean_window_similarity": 0.7704,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.080": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.693,
+          "mean_window_similarity": 0.7259,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 1 +0.120": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.741,
+          "mean_window_similarity": 0.7707,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.005": {
+          "local_as_known": 39,
+          "escalated": 1,
+          "escalation_reasons": {
+            "near_miss": 1
+          },
+          "windows": 40,
+          "mean_similarity": 0.931,
+          "mean_window_similarity": 0.9947,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.010": {
+          "local_as_known": 1,
+          "escalated": 39,
+          "escalation_reasons": {
+            "near_miss": 39
+          },
+          "windows": 40,
+          "mean_similarity": 0.92,
+          "mean_window_similarity": 0.982,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.020": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "near_miss": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.884,
+          "mean_window_similarity": 0.9416,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.030": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "near_miss": 38,
+            "unknown": 2
+          },
+          "windows": 40,
+          "mean_similarity": 0.824,
+          "mean_window_similarity": 0.8788,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.050": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.718,
+          "mean_window_similarity": 0.7664,
+          "mean_confidence": 1.0,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.080": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.638,
+          "mean_window_similarity": 0.6813,
+          "mean_confidence": 0.999,
+          "spectra_below_confidence_gate": 0
+        },
+        "B peak 2 +0.120": {
+          "local_as_known": 0,
+          "escalated": 40,
+          "escalation_reasons": {
+            "unknown": 40
+          },
+          "windows": 40,
+          "mean_similarity": 0.622,
+          "mean_window_similarity": 0.665,
+          "mean_confidence": 0.995,
+          "spectra_below_confidence_gate": 0
+        }
+      }
+    }
+  }
+}

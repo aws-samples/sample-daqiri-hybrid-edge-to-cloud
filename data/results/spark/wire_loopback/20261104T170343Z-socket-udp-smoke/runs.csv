@@ -1,0 +1,4 @@
+platform,lang,backend,post_process,payload,batch,observed_max_rx_burst,pairs,target_gbps,rep,seconds,packets,bytes,pps,gbps,rx_gbps,drops,drops_kind,cpu_master_core,cpu_tx_core,cpu_rx_core,cpu_master_pct,cpu_tx_pct,cpu_rx_pct,gpu_sm_pct,gpu_mem_pct,post_process_gemm_dim,post_process_sync
+dgx-spark,cpp,socket-udp,none,8000,32,32,4,0,1,30.0438,47626779,381014232000,1585245,101.456,85.915,7295218,udp-app-tx-minus-rx,8,17,16,0.6,48.5,40.3,0.0,0.0,1024,default
+dgx-spark,cpp,socket-udp,none,8000,32,32,4,0,2,30.0301,44527104,356216832000,1482749,94.896,81.416,6325087,udp-app-tx-minus-rx,8,17,16,12.8,56.3,39.0,0.0,0.0,1024,default
+dgx-spark,cpp,socket-udp,none,8000,32,32,4,0,3,30.0341,43342054,346736432000,1443095,92.358,79.478,6044628,udp-app-tx-minus-rx,8,17,16,11.3,55.9,37.7,0.0,0.0,1024,default

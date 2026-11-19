@@ -1,0 +1,36 @@
+[INFO] /workspace/daqiri/src/../include/daqiri/common.h:1983: Finished reading DAQIRI configuration
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:4289: Initializing ibverbs (MPRQ) raw backend
+[INFO] /workspace/daqiri/src/engine.cpp:876: Registering memory regions
+[INFO] /workspace/daqiri/src/engine.cpp:1147: Successfully allocated memory region Data_RX_GPU at 0xecc0e0000000 type 1 with 8064 bytes (51200 elements @ 8192 bytes total 419430400)
+[INFO] /workspace/daqiri/src/engine.cpp:1147: Successfully allocated memory region Data_TX_GPU at 0xecc0c0000000 type 1 with 8064 bytes (51200 elements @ 8192 bytes total 419430400)
+[INFO] /workspace/daqiri/src/engine.cpp:1159: Finished allocating memory regions
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:1077: Opened ibverbs device roceP2p1s0f0 (ctx 0xc90e1833c450, pd 0xc90e18090120)
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:1275: Registered MR Data_TX_GPU base 0xecc0c0000000 size 419430400 lkey 1657159
+[WARN] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:8493: TX queue 0 storage provides 51200 slots, but device max_qp_wr 8192 limits usable TX capacity to 4096 slots; using the effective limit 4096
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:8617: TX SQ mapped q0: sqn 5020, wqe_cnt 16384, stride 64, bf.size 256, cqe_cnt 8192
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:8747: TX queue 0 ready in indirect mode: 4096 slots of 8192B, qp 0xc90e180904d8 (mr Data_TX_GPU)
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:1077: Opened ibverbs device roceP2p1s0f1 (ctx 0xc90e185b3290, pd 0xc90e184424a0)
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:1275: Registered MR Data_RX_GPU base 0xecc0e0000000 size 419430400 lkey 1952972
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:1399: Striding RQ q0: stride=8192B strides/WQE=64 region=524288B num_wqe=512 (two_byte_shift=0)
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:1403: striding_rq_caps q0: stride_log[6,13] strides_log[3,16] (using stride_log=13 strides_log=6)
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:3619: DevX CQ q0: cqn 7364 cqe_cnt 32768 (eqn 7)
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:1420: DevX striding RQ ready: rqn 12589308 (q0)
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:6357: MTU: port 0 requires frame 8064 B (target netdev MTU 8050)
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:6357: MTU: port 1 requires frame 8064 B (target netdev MTU 8050)
+[WARN] /workspace/daqiri/src/net_pause.cpp:198: Flow control: port 0 (enP2p1s0f0np0) has 802.3x pause enabled (rx on, tx on). A paused link idles instead of dropping, so this can prevent achieving higher rates with no drop counter to reveal it. Disable both directions with 'ethtool -A enP2p1s0f0np0 rx off tx off' if this link is meant to be lossy; leave it on for lossless RoCE/PFC fabrics and for peers that cannot absorb line rate, where disabling it turns the throttling into drops.
+[WARN] /workspace/daqiri/src/net_pause.cpp:198: Flow control: port 1 (enP2p1s0f1np1) has 802.3x pause enabled (rx on, tx on). A paused link idles instead of dropping, so this can prevent achieving higher rates with no drop counter to reveal it. Disable both directions with 'ethtool -A enP2p1s0f1np1 rx off tx off' if this link is meant to be lossy; leave it on for lossless RoCE/PFC fabrics and for peers that cannot absorb line rate, where disabling it turns the throttling into drops.
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:3371: Flow 'flow_0' -> queue 0 (port 1): udp_src=4096 udp_dst=4096 ipv4_len=0
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:2420: HCA flex-parser (roceP2p1s0f0): FLEX_PARSE_GRAPH general-object not supported
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:2424: HCA send-scheduling caps (roceP2p1s0f0): wait_on_time=1 wait_on_data=1 device_frequency_khz=1000000 real_time_clock=yes -> set_packet_tx_time ENABLED
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:4413: TX queue 0 tx_eth_src: source MAC 02:00:00:00:00:03
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:4421: ibverbs backend initialized with 1 RX queue(s), 1 TX queue(s)
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:5113: RX worker started for port 1 queue 0 on core 19 (1 queue(s)/core)
+TX complete: interface=tx_port queue=0 packets=46344192 bytes=373719564288 bursts=45258 seconds=30.01
+RX complete: interface=rx_port queue=0 packets=46340096 bytes=373686534144 bursts=45254 seconds=30.0104
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:7895: ibverbs RX port 1 q0 (indirect): packets=46341935 fillers=0 cqe_errors=0 reposts=724064 app_ring_full_drops=0 bursts (0 pkts) direct_poll_conflicts=0 compressed_sessions=0 compressed_cqes=0
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:7906: ibverbs TX port 0 q0 (indirect): posted=46344192 completed=46341632 inflight=2560 handoff_full_drops=0 bursts (0 pkts) direct_no_space=0 direct_conflicts=0 full_bf_wqebbs=0 inline_wqes=0 direct_cq_polls=0 direct_signaled_wqes=0 direct_drain_nops=0
+[INFO] /workspace/daqiri/src/net_pause.cpp:234:       rx_pause_ctrl_phy:		0
+[INFO] /workspace/daqiri/src/net_pause.cpp:235:       tx_pause_ctrl_phy:		0
+[INFO] /workspace/daqiri/src/net_pause.cpp:234:       rx_pause_ctrl_phy:		0
+[INFO] /workspace/daqiri/src/net_pause.cpp:235:       tx_pause_ctrl_phy:		0
+[INFO] /workspace/daqiri/src/engines/ibverbs/daqiri_ibverbs_engine.cpp:5136: RX worker stopped for port 1 queue 0: cqe_seen=46344192 data=46344192 filler=0 err=0 cq_ci=46344192 reposts=724064

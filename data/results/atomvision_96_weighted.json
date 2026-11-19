@@ -1,0 +1,115 @@
+{
+  "lineage": {
+    "split": {
+      "train": 5833,
+      "val": 1029,
+      "test": 2288
+    },
+    "class_counts": {
+      "train": {
+        "0": 1655,
+        "1": 973,
+        "2": 1688,
+        "3": 460,
+        "4": 1057
+      },
+      "val": {
+        "0": 267,
+        "1": 174,
+        "2": 318,
+        "3": 71,
+        "4": 199
+      },
+      "test": {
+        "0": 640,
+        "1": 382,
+        "2": 669,
+        "3": 178,
+        "4": 419
+      }
+    },
+    "split_policy": "source dataset's published test split held out",
+    "sample_shape": [
+      96,
+      96
+    ],
+    "source": {
+      "name": "AtomVision STEM 2-D images (stem_2d_image.zip)",
+      "url": "https://figshare.com/articles/figure/AtomVision_data/16788268",
+      "license": "CC BY 4.0",
+      "nature": "simulated STEM images, labeled by 2-D Bravais lattice (5 classes)"
+    }
+  },
+  "reduction_ratio": 5.275,
+  "metrics": {
+    "model_id": "clf-1793785016-3e2b12be",
+    "model_key": "models/atomvision/clf-1793785016-3e2b12be/model.pt",
+    "task": "image-classification",
+    "num_classes": 5,
+    "width": 9216,
+    "sample_shape": [
+      96,
+      96
+    ],
+    "model_class": "ImageCNN2D",
+    "epochs": 15,
+    "class_weighted": true,
+    "train_seconds": 389.94,
+    "majority_class_test_accuracy": 0.2924,
+    "baseline_test_accuracy": 0.2614,
+    "trained_test_accuracy": 0.6595,
+    "baseline_balanced_accuracy": 0.1862,
+    "trained_balanced_accuracy": 0.6342,
+    "improvement": 0.3982,
+    "confusion_matrix": [
+      [
+        513,
+        0,
+        1,
+        113,
+        13
+      ],
+      [
+        0,
+        363,
+        3,
+        6,
+        10
+      ],
+      [
+        23,
+        87,
+        338,
+        29,
+        192
+      ],
+      [
+        70,
+        16,
+        7,
+        65,
+        20
+      ],
+      [
+        38,
+        21,
+        72,
+        58,
+        230
+      ]
+    ],
+    "test_samples": 2288,
+    "created": 1793785016.69169,
+    "sha256": "3e2b12bed68df825f7ba0df4a2b11594dee31290002d4ca58faec3fe4c137ebf"
+  },
+  "timing": {
+    "host": "local CPU",
+    "source_decode_s": 11.5,
+    "edge_reduce_s": 1.98,
+    "land_s": 0.0,
+    "curate_s": 11.73,
+    "train_s": 389.94,
+    "train_stage_total_s": 396.6,
+    "store": "mem"
+  }
+}

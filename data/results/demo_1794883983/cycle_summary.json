@@ -1,0 +1,61 @@
+{
+  "cycle_id": "c1794883983-demo",
+  "run_ids": [
+    "r1-1794883983"
+  ],
+  "data_note": "spectra are synthetic, produced by the instrument/spectra.py emulator; the pipeline, Claude calls, training and metrics are real",
+  "escalations": 10,
+  "verdict_counts": {
+    "novel": 10,
+    "matched_known": 0,
+    "unlabeled": 0,
+    "held_for_review": 0
+  },
+  "verdict_accuracy": {
+    "scored": 10,
+    "correct": 10,
+    "accuracy": 1.0,
+    "novel_ground_truth": 10,
+    "novel_called": 10,
+    "novel_recall": 1.0,
+    "novel_precision": 1.0
+  },
+  "reasoner_source": "bedrock:us.anthropic.claude-sonnet-5-5",
+  "reasoner_fallback_count": 0,
+  "reasoner_errors": [],
+  "verdict_latency_s": {
+    "p50": 1.86,
+    "max": 2.39,
+    "total": 18.825,
+    "n": 10
+  },
+  "verdict_tokens": {
+    "input_tokens": 9233,
+    "output_tokens": 1914
+  },
+  "labels_from": "reasoner verdicts only (ground truth used for scoring only)",
+  "num_classes": 5,
+  "train_seconds": 2.391,
+  "device": "cuda",
+  "epochs": 15,
+  "test_accuracy": 1.0,
+  "emulator_eval": {
+    "overall": 1.0,
+    "per_class": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0
+    },
+    "samples_per_class": 200,
+    "note": "fresh emulator spectra with ground-truth labels; scoring only"
+  },
+  "dataset_key": "curated/closed_loop/c1794883983-demo/dataset.npz",
+  "lineage_key": "curated/closed_loop/c1794883983-demo/lineage.json",
+  "model": {
+    "model_id": "clf-1794884105-de4882a2",
+    "key": "models/clf-1794884105-de4882a2/bundle.bin",
+    "sha256": "3197faa374a166d7d4aa715e14606dba736fb1af59f11a87d51f270649d074ff"
+  }
+}

@@ -1,0 +1,41 @@
+# Vendored deps (installed via pip --target; not committed)
+pylibs/
+infra/pylibs/
+
+# CDK
+infra/cdk.out/
+infra/cdk.context.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+
+# Downloaded datasets (fetch per machine; see README)
+data/
+
+# Local
+/tmp/
+*.log
+
+# Build bundles
+dist/
+
+# Local environment (instance id, Spark host, AWS profile)
+.env.local
+
+# draw.io backups
+*.drawio.bkp
+.$*.bkp
+
+# Generated run specs (demo/registry_match.py)
+runs/*.yaml
+
+# Full host environment dumps from the DAQIRI bench harness (MACs, disk UUIDs);
+# only runs.csv and the README summary are committed
+data/results/spark/wire_loopback/*/environment.txt
+
+# Run specs saved next to demo results (carry snapshot provenance)
+data/results/*/registry-*.yaml

@@ -1,0 +1,49 @@
+%YAML 1.2
+---
+# DAQIRI config: DGX Spark edge, instrument emulator -> DAQIRI over UDP loopback.
+#
+# Based on NVIDIA's examples/daqiri_bench_socket_udp_tx_rx.yaml (DAQIRI 2026.7.0)
+# schema: daqiri.cfg -> memory_regions / interfaces[].socket_config.
+#
+# One datagram == one spectrum: seq (u32) + window (u32) + 512 x float32
+# = 8 + 2048 = 2056 bytes. max_payload_size and buf_size are 2112 (2056 rounded
+# up to a 64-byte multiple) so a full spectrum always fits one buffer.
+#
+# Loopback only. local_addr binds 127.0.0.1; remote_addr pins the expected peer
+# (instrument/udp_emitter.py binds 127.0.0.1:5002), so the kernel rejects other
+# sources and recvmmsg() batching up to batch_size is allowed.
+#
+# Memory kind "host": the edge loop reads datagrams on the CPU via
+# get_packet_bytes() and runs the CNN gate itself (GB10 cannot peer-DMA the NIC
+# into device memory anyway; see configs/daqiri_spark_socket.yaml).
+daqiri:
+  cfg:
+    version: 1
+    stream_type: "socket"
+    master_core: 3
+    debug: false
+    log_level: "warn"
+
+    memory_regions:
+    - name: "SPECTRA_RX"
+      kind: "host"
+      affinity: 0
+      num_bufs: 4096          # > one 40-window run (1280 datagrams) of headroom
+      buf_size: 2112
+
+    interfaces:
+    - name: udp_server
+      address: 127.0.0.1
+      socket_config:
+        mode: server
+        local_addr: "udp://127.0.0.1:5001"
+        remote_addr: "udp://127.0.0.1:5002"
+        max_payload_size: 2112
+      rx:
+        queues:
+        - name: "Spectra_RX_Queue"
+          id: 0
+          cpu_core: 8
+          batch_size: 32      # one window of spectra per recvmmsg() at most
+          memory_regions:
+            - "SPECTRA_RX"

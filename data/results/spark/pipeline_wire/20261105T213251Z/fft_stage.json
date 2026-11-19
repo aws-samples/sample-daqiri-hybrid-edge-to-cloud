@@ -1,0 +1,78 @@
+[
+ {
+  "device": "cuda",
+  "batch": 8,
+  "image_shape": [
+   32,
+   512
+  ],
+  "windows": 225192,
+  "seconds": 3.0,
+  "windows_per_s": 75062.1,
+  "wire_equiv_gbps": 39.508,
+  "per_window_us": {
+   "assemble": 6.431,
+   "h2d": 2.278,
+   "fft": 2.24,
+   "d2h_reduce": 1.657
+  },
+  "windows_per_s_for_100gbps": 189992.7
+ },
+ {
+  "device": "cuda",
+  "batch": 32,
+  "image_shape": [
+   32,
+   512
+  ],
+  "windows": 297984,
+  "seconds": 3.0,
+  "windows_per_s": 99318.4,
+  "wire_equiv_gbps": 52.275,
+  "per_window_us": {
+   "assemble": 6.952,
+   "h2d": 1.507,
+   "fft": 0.722,
+   "d2h_reduce": 0.515
+  },
+  "windows_per_s_for_100gbps": 189992.7
+ },
+ {
+  "device": "cuda",
+  "batch": 128,
+  "image_shape": [
+   32,
+   512
+  ],
+  "windows": 277632,
+  "seconds": 3.0,
+  "windows_per_s": 92534.8,
+  "wire_equiv_gbps": 48.704,
+  "per_window_us": {
+   "assemble": 7.89,
+   "h2d": 1.27,
+   "fft": 1.163,
+   "d2h_reduce": 0.194
+  },
+  "windows_per_s_for_100gbps": 189992.7
+ },
+ {
+  "device": "cuda",
+  "batch": 512,
+  "image_shape": [
+   32,
+   512
+  ],
+  "windows": 198656,
+  "seconds": 3.001,
+  "windows_per_s": 66193.5,
+  "wire_equiv_gbps": 34.84,
+  "per_window_us": {
+   "assemble": 11.815,
+   "h2d": 1.204,
+   "fft": 1.639,
+   "d2h_reduce": 0.163
+  },
+  "windows_per_s_for_100gbps": 189992.7
+ }
+]

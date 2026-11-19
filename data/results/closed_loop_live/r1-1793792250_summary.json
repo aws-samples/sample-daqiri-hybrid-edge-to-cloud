@@ -1,0 +1,83 @@
+{
+  "run_id": "r1-1793792250",
+  "data": "synthetic spectra (instrument/spectra.py)",
+  "source": "DAQIRI UDP RX",
+  "windows": 40,
+  "local": 30,
+  "escalated": 10,
+  "escalation_rate": 0.25,
+  "per_class": {
+    "0": {
+      "windows": 8,
+      "local": 8,
+      "escalated": 0,
+      "local_correct": 8,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "1": {
+      "windows": 8,
+      "local": 8,
+      "escalated": 0,
+      "local_correct": 8,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "2": {
+      "windows": 7,
+      "local": 7,
+      "escalated": 0,
+      "local_correct": 7,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "3": {
+      "windows": 7,
+      "local": 7,
+      "escalated": 0,
+      "local_correct": 7,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "4": {
+      "windows": 10,
+      "local": 0,
+      "escalated": 10,
+      "local_correct": 0,
+      "local_accuracy": null,
+      "edge_correct_rate": 0.0
+    }
+  },
+  "gate_latency_ms": {
+    "p50": 0.335,
+    "p95": 0.404,
+    "max": 0.919,
+    "warmup_excluded_ms": 266.085
+  },
+  "model_id_before": "clf-1793791794-e77d076c",
+  "model_id_after": "clf-1793791794-e77d076c",
+  "model_reply": {
+    "result": "no_update",
+    "model_id": "clf-1793791794-e77d076c"
+  },
+  "pull_first": {
+    "result": "applied",
+    "model_id": "clf-1793791794-e77d076c",
+    "sha256": "d261102a92b533f8b7221bbacf4e8e55a28e8baa61068ea28cdfab5bc1af05eb"
+  },
+  "device": "cuda",
+  "elapsed_s": 0.196,
+  "decisions_log": "/work/out/r1-1793792250/r1-1793792250_decisions.jsonl",
+  "bootstrap_local": false,
+  "daqiri_rx": {
+    "packets": 1280,
+    "bytes": 2631680,
+    "bad_datagrams": 0,
+    "duplicates": 0,
+    "partial_windows": 0,
+    "missing_windows": 0,
+    "bursts": 41,
+    "first_packet_s": 0.035,
+    "rx_elapsed_s": 0.16
+  }
+}

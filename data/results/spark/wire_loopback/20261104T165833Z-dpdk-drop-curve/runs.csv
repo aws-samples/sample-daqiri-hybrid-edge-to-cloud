@@ -1,0 +1,5 @@
+platform,lang,backend,post_process,payload,batch,observed_max_rx_burst,pairs,target_gbps,rep,seconds,packets,bytes,pps,gbps,rx_gbps,drops,drops_kind,cpu_master_core,cpu_tx_core,cpu_rx_core,cpu_master_pct,cpu_tx_pct,cpu_rx_pct,gpu_sm_pct,gpu_mem_pct,post_process_gemm_dim,post_process_sync
+dgx-spark,cpp,dpdk,none,1024,10240,0,1,85,1,30.0491,291133440,316753182720,9688591,84.329,84.329,516,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,3.7,85.7,85.7,0.0,0.0,1024,default
+dgx-spark,cpp,dpdk,none,1024,10240,0,1,88,1,30.053,301475840,328005713920,10031472,87.314,87.314,33,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,3.1,89.2,89.2,0.0,0.0,1024,default
+dgx-spark,cpp,dpdk,none,1024,10240,0,1,91,1,30.0185,311398400,338801459200,10373550,90.291,90.291,350,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,2.7,91.6,91.6,0.0,0.0,1024,default
+dgx-spark,cpp,dpdk,none,1024,10240,0,1,94,1,30.0251,321730560,350042849280,10715387,93.267,93.267,1247,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,2.9,91.7,91.7,0.0,0.0,1024,default

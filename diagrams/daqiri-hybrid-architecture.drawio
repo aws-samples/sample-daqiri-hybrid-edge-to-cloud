@@ -1,0 +1,313 @@
+<mxfile host="Electron" agent="daqiri-hybrid-poc">
+  <diagram id="daqiri-hybrid-arch" name="DAQIRI Hybrid - Closed Loop">
+    <mxGraphModel dx="1720" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1720" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontStyle=1;fontColor=#232F3E;" value="DAQIRI Hybrid closed loop: instrument registry, GPU edge triage, AWS outer loop, model pull-back">
+          <mxGeometry x="20" y="12" width="1680" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;fontColor=#545B64;" value="NVIDIA + AWS, scientific instrument data. Only escalations cross the WAN. The edge holds no AWS credentials. Live run 2026-11-04.">
+          <mxGeometry x="20" y="42" width="1680" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- Zone 1: Instrument Registry -->
+        <mxCell id="zRegistry" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=2;fillColor=#F7F8F8;strokeColor=#879196;verticalAlign=top;align=left;spacingLeft=40;spacingTop=6;fontSize=12;fontStyle=1;fontColor=#232F3E;" value="Instrument Registry Edge Registry">
+          <mxGeometry x="20" y="80" width="300" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" parent="1" vertex="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#232F3E;strokeColor=none;fontColor=#FFFFFF;fontSize=11;fontStyle=1;" value="1">
+          <mxGeometry x="30" y="87" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="neptune" parent="1" vertex="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#C925D1;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=9;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.neptune;" value="">
+          <mxGeometry x="40" y="124" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="neptuneLbl" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontColor=#232F3E;whiteSpace=wrap;" value="&lt;b&gt;Amazon Neptune Analytics&lt;/b&gt;&lt;br&gt;instrument knowledge graph&lt;br&gt;27 instruments, 154 capabilities">
+          <mxGeometry x="92" y="120" width="220" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="match" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Match: 15 T FTICR mass spectrometer&lt;/b&gt;&lt;br&gt;mass spec lab&lt;br&gt;non-targeted metabolomics via FIA-MRMS (0.85)">
+          <mxGeometry x="36" y="190" width="268" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="tap" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Tap point: transient capture unit&lt;/b&gt;&lt;br&gt;raw time-domain transients, same lab&lt;br&gt;Thunderbolt egress toward the edge">
+          <mxGeometry x="36" y="280" width="268" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="overlay" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFF4D6;strokeColor=#B7791F;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;DAQIRI capability overlay: Inferred 0.50&lt;/b&gt;&lt;br&gt;computed locally, never written to the graph&lt;br&gt;status: proposed">
+          <mxGeometry x="36" y="362" width="268" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="runspec" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#232F3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Run spec to the edge&lt;/b&gt;&lt;br&gt;instrument, lab, DAQ id, provenance&lt;br&gt;&lt;font color=&quot;#B7791F&quot;&gt;ingest about 0.1 to 1 Gb/s raw (estimate)&lt;/font&gt;">
+          <mxGeometry x="36" y="452" width="268" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="registryNote" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontSize=9;fontStyle=2;fontColor=#545B64;whiteSpace=wrap;" value="Instrument Registry graph snapshot, public names. 17 instruments, 301 edges, each with confidence and source.">
+          <mxGeometry x="36" y="552" width="268" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eb1" parent="1" edge="1" source="neptune" target="match" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#545B64;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.097;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eb2" parent="1" edge="1" source="match" target="tap" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#545B64;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eb3" parent="1" edge="1" source="tap" target="overlay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#545B64;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eb4" parent="1" edge="1" source="overlay" target="runspec" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#545B64;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Zone 2: Edge -->
+        <mxCell id="zEdge" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=2;fillColor=#F7F8F8;strokeColor=#879196;verticalAlign=top;align=left;spacingLeft=40;spacingTop=6;fontSize=12;fontStyle=1;fontColor=#232F3E;" value="On-prem edge: NVIDIA DGX Spark (GB10), no AWS credentials">
+          <mxGeometry x="340" y="80" width="570" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" parent="1" vertex="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#232F3E;strokeColor=none;fontColor=#FFFFFF;fontSize=11;fontStyle=1;" value="2">
+          <mxGeometry x="350" y="87" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="emu" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Instrument emulator&lt;/b&gt;&lt;br&gt;synthetic FTICR spectra, 512 channels&lt;br&gt;40 windows of 32 spectra, 25% novel">
+          <mxGeometry x="360" y="140" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="daqiri" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=8;spacingRight=6;strokeWidth=2;" value="&lt;b&gt;NVIDIA DAQIRI 2026.7.0 RX&lt;/b&gt;&lt;br&gt;UDP socket engine, loopback&lt;br&gt;1280 of 1280 datagrams, 0 dropped">
+          <mxGeometry x="360" y="230" width="250" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="reduce" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Edge reduce (CUDA)&lt;/b&gt;&lt;br&gt;smooth, peak summary,&lt;br&gt;one reduced chunk per window">
+          <mxGeometry x="360" y="334" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="result" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E6F4EA;strokeColor=#1E8E3E;strokeWidth=2;fontColor=#232F3E;fontSize=11;align=left;spacingLeft=10;spacingRight=6;" value="&lt;b&gt;Result after one loop&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;escalation 25% -&amp;gt; 0%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;novel compound decided at edge,&lt;br&gt;10 of 10 correct, with either gate engine">
+          <mxGeometry x="360" y="440" width="250" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="gate" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#FF9900;strokeWidth=2;fontColor=#232F3E;fontSize=11;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;" value="&lt;b&gt;Triage gate&lt;/b&gt;, one engine per run">
+          <mxGeometry x="640" y="140" width="250" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="cnn" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Signature library + CNN&lt;/b&gt;&lt;br&gt;0.335 ms per window (p50)&lt;br&gt;new compound: retrain, push model">
+          <mxGeometry x="652" y="170" width="226" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="decider" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Strands Decider 2B&lt;/b&gt;&lt;br&gt;112.7 ms per window (p50)&lt;br&gt;calibrated gate 0.448&lt;br&gt;new compound: edit library text">
+          <mxGeometry x="652" y="254" width="226" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="local" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Decide locally&lt;/b&gt;: known classes 30 of 30&lt;br&gt;unknown or low confidence: escalate">
+          <mxGeometry x="652" y="356" width="226" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="apply" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Apply model bundle&lt;/b&gt;&lt;br&gt;verify sha256, then swap weights&lt;br&gt;and signature library">
+          <mxGeometry x="640" y="480" width="250" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ee1" parent="1" edge="1" source="emu" target="daqiri" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ee2" parent="1" edge="1" source="daqiri" target="reduce" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ee3" parent="1" edge="1" source="reduce" target="gate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.7467;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ee4" parent="1" edge="1" source="apply" target="gate" value="v1 bundle" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#232F3E;strokeWidth=2;dashed=1;fontSize=9;fontColor=#232F3E;labelBackgroundColor=#F7F8F8;exitX=0.5;exitY=0;entryX=0.5;entryY=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eRun" parent="1" edge="1" source="runspec" target="emu" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#545B64;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="330" y="494" />
+              <mxPoint x="330" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Zone 3: WAN -->
+        <mxCell id="zWan" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=2;fillColor=#FFF8EE;strokeColor=#FF9900;dashed=1;verticalAlign=top;align=left;spacingLeft=36;spacingTop=6;fontSize=12;fontStyle=1;fontColor=#232F3E;" value="WAN hop">
+          <mxGeometry x="930" y="80" width="170" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" parent="1" vertex="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#232F3E;strokeColor=none;fontColor=#FFFFFF;fontSize=11;fontStyle=1;" value="3">
+          <mxGeometry x="940" y="87" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="spark9000" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=center;" value="&lt;b&gt;Spark :9000&lt;/b&gt;&lt;br&gt;escalations only&lt;br&gt;SSH reverse tunnel">
+          <mxGeometry x="942" y="166" width="146" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="mac" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=center;" value="&lt;b&gt;Operator Mac&lt;/b&gt;&lt;br&gt;outbound only">
+          <mxGeometry x="942" y="256" width="146" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ssm" parent="1" vertex="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=9;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.systems_manager;" value="">
+          <mxGeometry x="993" y="340" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ssmLbl" parent="1" vertex="1" style="text;html=1;align=center;verticalAlign=top;strokeColor=none;fillColor=none;fontSize=10;fontColor=#232F3E;whiteSpace=wrap;" value="&lt;b&gt;AWS Systems Manager&lt;/b&gt;&lt;br&gt;port forwarding&lt;br&gt;TLS + IAM">
+          <mxGeometry x="942" y="388" width="146" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="wanNote" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontSize=9;fontStyle=2;fontColor=#545B64;whiteSpace=wrap;" value="VPC Block Public Access blocks ingress, so no internet port is open on AWS. The hop runs through the Mac for that reason. The model pull-back returns over this same outbound session.">
+          <mxGeometry x="942" y="452" width="146" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="eEsc" parent="1" edge="1" source="gate" target="spark9000" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=3;exitX=1;exitY=0.193;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ew1" parent="1" edge="1" source="spark9000" target="mac" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ew2" parent="1" edge="1" source="mac" target="ssm" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Zone 4: AWS -->
+        <mxCell id="zAws" parent="1" vertex="1" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=#FFFFFF;verticalAlign=top;align=left;spacingLeft=30;fontColor=#232F3E;dashed=0;" value="AWS Cloud, us-west-2">
+          <mxGeometry x="1120" y="80" width="580" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="zVpc" parent="1" vertex="1" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=1;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#8C4FFF;dashed=0;" value="Amazon VPC, VPC Block Public Access: block ingress">
+          <mxGeometry x="1134" y="112" width="400" height="516" as="geometry" />
+        </mxCell>
+        <mxCell id="vpce" parent="1" vertex="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=9;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.endpoints;" value="">
+          <mxGeometry x="1150" y="150" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="vpceLbl" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontColor=#232F3E;whiteSpace=wrap;" value="&lt;b&gt;Private VPC endpoints&lt;/b&gt;: SSM, SSM messages,&lt;br&gt;EC2 messages, Bedrock runtime, S3 gateway">
+          <mxGeometry x="1192" y="146" width="326" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ec2" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=62;spacingRight=6;" value="&lt;b&gt;Amazon EC2 g5.xlarge, NVIDIA A10G&lt;/b&gt;&lt;br&gt;Deep Learning AMI, receiver :9000&lt;br&gt;no inbound internet port">
+          <mxGeometry x="1150" y="204" width="368" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="ec2Icon" parent="1" vertex="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=9;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;" value="">
+          <mxGeometry x="1160" y="218" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=9;align=center;verticalAlign=bottom;spacingBottom=4;" value="&lt;b&gt;Amazon S3 landing&lt;/b&gt;&lt;br&gt;escalations/&lt;br&gt;outer_loop/&lt;br&gt;models/ (versioned)">
+          <mxGeometry x="1550" y="168" width="140" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="s3Icon" parent="1" vertex="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=9;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;" value="">
+          <mxGeometry x="1602" y="174" width="36" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="bedrock" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=9;align=center;verticalAlign=bottom;spacingBottom=4;" value="&lt;b&gt;Amazon Bedrock&lt;/b&gt;&lt;br&gt;Claude Sonnet 4.5&lt;br&gt;no fallback used">
+          <mxGeometry x="1550" y="400" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="bedrockIcon" parent="1" vertex="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#01A88D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=9;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.bedrock;" value="">
+          <mxGeometry x="1602" y="406" width="36" height="36" as="geometry" />
+        </mxCell>
+
+        <mxCell id="outer" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=3;fillColor=#FFFFFF;strokeColor=#FF9900;strokeWidth=2;fontColor=#232F3E;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=34;spacingTop=4;" value="Outer loop on the EC2 A10G">
+          <mxGeometry x="1150" y="296" width="368" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="b4" parent="1" vertex="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#232F3E;strokeColor=none;fontColor=#FFFFFF;fontSize=11;fontStyle=1;" value="4">
+          <mxGeometry x="1158" y="301" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="verdict" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=6;spacingRight=4;" value="&lt;b&gt;a. Verdicts&lt;/b&gt;&lt;br&gt;Claude Sonnet 4.5 on Amazon Bedrock&lt;br&gt;10 of 10 correct vs ground truth&lt;br&gt;labels come only from Claude">
+          <mxGeometry x="1340" y="330" width="166" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="curate" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=6;spacingRight=4;" value="&lt;b&gt;b. Curate with lineage&lt;/b&gt;&lt;br&gt;Claude-labeled novel windows plus known seed data&lt;br&gt;curated/closed_loop/">
+          <mxGeometry x="1162" y="330" width="166" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="retrain" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=6;spacingRight=4;" value="&lt;b&gt;c. GPU retrain&lt;/b&gt;&lt;br&gt;SpectralCNN on the A10G&lt;br&gt;3.09 s, 15 epochs&lt;br&gt;held-out accuracy 1.0 (510)">
+          <mxGeometry x="1162" y="476" width="166" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="publish" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#232F3E;fontSize=10;align=left;spacingLeft=6;spacingRight=4;" value="&lt;b&gt;d. Publish versioned bundle&lt;/b&gt;&lt;br&gt;weights + signature library, sha256&lt;br&gt;S3 models/latest.json">
+          <mxGeometry x="1340" y="476" width="166" height="120" as="geometry" />
+        </mxCell>
+
+        <mxCell id="eSsm" parent="1" edge="1" source="ssm" target="ec2" value="port-forward" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=3;fontSize=9;fontColor=#232F3E;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry x="0.35" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1110" y="362" />
+              <mxPoint x="1110" y="242" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eS3" parent="1" edge="1" source="ec2" target="s3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.578;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eS3v" parent="1" edge="1" source="s3" target="verdict" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=2;exitX=0.5;exitY=1;entryX=1;entryY=0.167;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1620" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eBed" parent="1" edge="1" source="verdict" target="bedrock" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeColor=#545B64;strokeWidth=1.5;exitX=1;exitY=0.833;entryX=0;entryY=0.3;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eo1" parent="1" edge="1" source="verdict" target="curate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=2;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eo2" parent="1" edge="1" source="curate" target="retrain" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eo3" parent="1" edge="1" source="retrain" target="publish" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 5: model pull-back -->
+        <mxCell id="ePull" parent="1" edge="1" source="publish" target="apply" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#232F3E;strokeWidth=2.5;dashed=1;exitX=0.5;exitY=1;entryX=0.5;entryY=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1423" y="666" />
+              <mxPoint x="765" y="666" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pullLbl" parent="1" vertex="1" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=#FFFFFF;fontSize=10;fontColor=#232F3E;whiteSpace=wrap;" value="&lt;b&gt;Model pull-back to the edge&lt;/b&gt;: edge sends MODEL_REQUEST on its own outbound tunnel, gets MODEL + sha256">
+          <mxGeometry x="830" y="655" width="560" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="b5" parent="1" vertex="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#232F3E;strokeColor=none;fontColor=#FFFFFF;fontSize=11;fontStyle=1;" value="5">
+          <mxGeometry x="800" y="655" width="22" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- 6: Next -->
+        <mxCell id="next" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#F9E3E1;strokeColor=#B04A3F;dashed=1;strokeWidth=1.5;fontColor=#232F3E;fontSize=10;align=left;verticalAlign=top;spacingLeft=40;spacingTop=6;spacingRight=8;" value="&lt;b&gt;Next (not built): Autonomous AI Researcher&lt;/b&gt;&lt;br&gt;Tunes the gate threshold and reduce settings against the test harness, runs the loop, scores each try, and writes results back to S3 outer_loop/ and the run spec. First target: the Decider gate, set today from one calibration run with a thin margin (0.483 vs 0.412).">
+          <mxGeometry x="20" y="700" width="560" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="b6" parent="1" vertex="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B04A3F;strokeColor=none;fontColor=#FFFFFF;fontSize=11;fontStyle=1;" value="6">
+          <mxGeometry x="30" y="707" width="22" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legend" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#FAFAFA;strokeColor=#CCCCCC;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=11;fontStyle=1;fontColor=#232F3E;" value="Legend">
+          <mxGeometry x="600" y="700" width="520" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="lgEm" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F4EA;strokeColor=#1E8E3E;" value="">
+          <mxGeometry x="612" y="728" width="26" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="lgEmT" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontColor=#232F3E;" value="measured or real in the live run">
+          <mxGeometry x="644" y="726" width="200" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lgAm" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#B7791F;" value="">
+          <mxGeometry x="612" y="750" width="26" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="lgAmT" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontColor=#232F3E;" value="estimate or inferred">
+          <mxGeometry x="644" y="748" width="200" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lgRd" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F9E3E1;strokeColor=#B04A3F;dashed=1;" value="">
+          <mxGeometry x="612" y="772" width="26" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="lgRdT" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontColor=#232F3E;" value="next step, not built">
+          <mxGeometry x="644" y="770" width="200" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lgA1" parent="1" edge="1" style="html=1;endArrow=block;endFill=1;strokeColor=#FF9900;strokeWidth=2.5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="735" as="sourcePoint" />
+            <mxPoint x="900" y="735" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lgA1T" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontColor=#232F3E;" value="data path and escalations">
+          <mxGeometry x="908" y="726" width="200" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lgA2" parent="1" edge="1" style="html=1;endArrow=block;endFill=1;strokeColor=#232F3E;strokeWidth=2;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="757" as="sourcePoint" />
+            <mxPoint x="900" y="757" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lgA2T" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontColor=#232F3E;" value="model bundle back to the edge">
+          <mxGeometry x="908" y="748" width="200" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lgA3" parent="1" edge="1" style="html=1;endArrow=block;endFill=1;strokeColor=#545B64;strokeWidth=1.5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="779" as="sourcePoint" />
+            <mxPoint x="900" y="779" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lgA3T" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontColor=#232F3E;" value="control, lookup, model call">
+          <mxGeometry x="908" y="770" width="200" height="18" as="geometry" />
+        </mxCell>
+
+        <!-- Sources -->
+        <mxCell id="sources" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#FAFAFA;strokeColor=#CCCCCC;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;spacingRight=8;fontSize=10;fontColor=#232F3E;" value="&lt;b&gt;Sources&lt;/b&gt;&lt;br&gt;data/results/closed_loop_live/RESULTS.md&lt;br&gt;data/results/decider_spark/RESULTS.md&lt;br&gt;data/registry/REGISTRY_REPORT.md, docs/CLOSED_LOOP_CONTRACT.md">
+          <mxGeometry x="1140" y="700" width="560" height="96" as="geometry" />
+        </mxCell>
+
+        <!-- Caveat -->
+        <mxCell id="caveat" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontStyle=2;fontColor=#545B64;" value="Caveats: spectra are synthetic (instrument/spectra.py). DAQIRI ran the UDP socket engine over loopback, not ConnectX-7 raw Ethernet at line rate. Instrument data rates are planning estimates, not measurements.">
+          <mxGeometry x="20" y="808" width="1680" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

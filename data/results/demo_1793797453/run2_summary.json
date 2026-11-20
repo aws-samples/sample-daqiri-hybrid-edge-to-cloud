@@ -1,0 +1,88 @@
+{
+  "run_id": "r2-1793797453",
+  "data": "synthetic spectra (instrument/spectra.py)",
+  "source": "DAQIRI UDP RX",
+  "windows": 40,
+  "local": 40,
+  "escalated": 0,
+  "escalation_rate": 0.0,
+  "per_class": {
+    "0": {
+      "windows": 8,
+      "local": 8,
+      "escalated": 0,
+      "local_correct": 8,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "1": {
+      "windows": 8,
+      "local": 8,
+      "escalated": 0,
+      "local_correct": 8,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "2": {
+      "windows": 7,
+      "local": 7,
+      "escalated": 0,
+      "local_correct": 7,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "3": {
+      "windows": 7,
+      "local": 7,
+      "escalated": 0,
+      "local_correct": 7,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "4": {
+      "windows": 10,
+      "local": 10,
+      "escalated": 0,
+      "local_correct": 10,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    }
+  },
+  "gate_latency_ms": {
+    "p50": 0.353,
+    "p95": 0.385,
+    "max": 0.982,
+    "warmup_excluded_ms": 275.385
+  },
+  "model_id_before": "clf-1793797550-de4882a2",
+  "model_id_after": "clf-1793797550-de4882a2",
+  "model_reply": {
+    "result": "no_update",
+    "model_id": "clf-1793797550-de4882a2"
+  },
+  "pull_first": {
+    "result": "applied",
+    "model_id": "clf-1793797550-de4882a2",
+    "sha256": "1c4d86df90eb6bcbfb484acd65e9c36b445e86d7ca2005e610b68b8e8ad003ec"
+  },
+  "device": "cuda",
+  "elapsed_s": 0.205,
+  "gate_engine": "cnn",
+  "gate_thresholds": {
+    "confidence_gate": 0.9,
+    "similarity_threshold": 0.8
+  },
+  "decisions_log": "/work/out/r2-1793797453/r2-1793797453_decisions.jsonl",
+  "bootstrap_local": false,
+  "daqiri_rx": {
+    "packets": 1280,
+    "bytes": 2631680,
+    "bad_datagrams": 0,
+    "duplicates": 0,
+    "partial_windows": 0,
+    "missing_windows": 0,
+    "bursts": 125,
+    "first_packet_s": 0.036,
+    "rx_elapsed_s": 0.168
+  }
+}

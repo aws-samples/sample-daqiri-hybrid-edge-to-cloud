@@ -1,0 +1,47 @@
+[project]
+name = "daqiri-hybrid-poc"
+version = "0.1.0"
+description = "DAQIRI hybrid architecture PoC: synthetic instrument -> edge reduce -> WAN -> S3 landing"
+requires-python = ">=3.10"
+# Exact pins. The full transitive set is locked in requirements.txt (operator
+# machine, tests, presenter) and infra/requirements.txt (CDK app); both were
+# audited with pip-audit and have CycloneDX SBOMs in docs/security/.
+dependencies = [
+    "numpy==2.5.4",
+    "boto3==1.43.124",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "moto[s3]==5.2.5",
+    "PyYAML==6.0.3",
+]
+# Only for local tests that need it; they are skipped without it. On EC2 the
+# Deep Learning AMI provides torch (PyTorch 2.14); on the DGX Spark, NVIDIA's
+# container provides it (2.10). Neither installs torch from this file.
+torch = [
+    "torch==2.14.1",
+]
+# Optional AtomVision image pipeline (instrument/atomvision.py).
+atomvision = [
+    "pillow==13.0.0",
+]
+presenter = [
+    # scripts/present.sh (pulls rich 15.0.0; see requirements.txt)
+    "textual==8.2.8",
+]
+infra = [
+    # Use with AWS CDK CLI 2.1147.0 (cloud assembly schema 55).
+    "aws-cdk-lib==2.275.0",
+    "constructs==10.8.1",
+    "cdk-nag==2.38.2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,4 @@
+enp1s0f0np0 8046
+enP2p1s0f0np0 9000
+enp1s0f1np1 9000
+enP2p1s0f1np1 8046

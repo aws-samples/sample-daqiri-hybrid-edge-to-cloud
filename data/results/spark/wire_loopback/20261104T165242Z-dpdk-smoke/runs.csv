@@ -1,0 +1,10 @@
+platform,lang,backend,post_process,payload,batch,observed_max_rx_burst,pairs,target_gbps,rep,seconds,packets,bytes,pps,gbps,rx_gbps,drops,drops_kind,cpu_master_core,cpu_tx_core,cpu_rx_core,cpu_master_pct,cpu_tx_pct,cpu_rx_pct,gpu_sm_pct,gpu_mem_pct,post_process_gemm_dim,post_process_sync
+dgx-spark,cpp,dpdk,none,8000,10240,0,1,0,1,30.0583,45864960,369855037440,1525867,98.437,98.437,0,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,3.6,85.7,85.7,0.0,0.0,1024,default
+dgx-spark,cpp,dpdk,none,8000,10240,0,1,0,2,30.019,45670400,368286105600,1521383,98.147,98.147,0,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,3.4,91.2,91.2,0.1,0.0,1024,default
+dgx-spark,cpp,dpdk,none,8000,10240,0,1,0,3,30.0473,45844480,369689886720,1525744,98.429,98.429,0,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,3.4,90.1,90.1,0.0,0.0,1024,default
+dgx-spark,cpp,dpdk,none,4096,10240,0,1,0,1,30.0567,95846400,398721024000,3188853,106.125,106.125,0,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,3.1,92.0,92.0,0.0,0.0,1024,default
+dgx-spark,cpp,dpdk,none,4096,10240,0,1,0,2,30.061,94033920,391181107200,3128104,104.103,104.103,0,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,3.1,90.3,90.7,0.0,0.0,1024,default
+dgx-spark,cpp,dpdk,none,4096,10240,0,1,0,3,30.0627,95088640,395568742400,3163011,105.265,105.265,0,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,3.2,92.1,92.1,0.1,0.0,1024,default
+dgx-spark,cpp,dpdk,none,1024,10240,0,1,0,1,30.0127,330229760,359289978880,11003001,95.770,95.770,27523716,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,2.8,91.2,91.2,0.0,0.0,1024,default
+dgx-spark,cpp,dpdk,none,1024,10240,0,1,0,2,30.0487,330885120,360003010560,11011628,95.845,95.845,27015713,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,2.7,91.1,90.8,0.1,0.0,1024,default
+dgx-spark,cpp,dpdk,none,1024,10240,0,1,0,3,30.0072,331018240,360147845120,11031294,96.016,96.016,26373029,dpdk-imissed+ierrors+nombuf+priority-buffer,8,17,18,3.1,91.7,91.8,0.0,0.0,1024,default

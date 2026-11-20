@@ -1,0 +1,67 @@
+# DAQIRI config — DGX Spark (GB10) edge node, socket stream.
+#
+# This is the configuration the edge/daqiri_adapter.py loads on the Spark via
+# daqiri.daqiri_init(). It is grounded in the DAQIRI Configuration YAML Reference
+# and the Concepts page, with the GB10-specific choices called out below.
+#
+# IMPORTANT GB10 / DGX Spark note (from the DAQIRI docs): on the integrated
+# NVIDIA GB10 GPU, "the NIC cannot peer-DMA into device memory", so the memory
+# region kind is `host_pinned` (pinned CPU pages via cudaHostAlloc), NOT
+# `device`. The reorder output is therefore CPU-addressable. On a discrete
+# Data Center GPU you would use `kind: device` with GPUDirect instead.
+#
+# Stream choice: `socket` with a tcp:// endpoint is the path closest to our
+# current WAN seam and the one we can simulate faithfully today. The Spark-native
+# high-rate upgrade is `stream_type: raw` (kernel-bypass raw Ethernet over
+# ConnectX-7, hardware reorder); see configs/daqiri_spark_raw.yaml notes in the
+# README for that path once line-rate capture is in scope.
+#
+# Cliff/NVIDIA: the <angle-bracket> values are the ones to fill per the actual
+# Spark — NIC PCIe address / interface, the instrument's TX endpoint, and the
+# CPU cores isolated for DAQIRI workers.
+
+version: 1
+stream_type: "socket"          # Linux socket stream; transport from the URI scheme
+master_core: 3
+log_level: "warn"
+
+memory_regions:
+  # host_pinned (NOT device) — required on GB10 where the NIC cannot peer-DMA
+  # into GPU VRAM. Holds the reorder output; CPU-addressable so our adapter can
+  # read it out with get_packet_bytes().
+  - name: "RX_PINNED"
+    kind: "host_pinned"
+    affinity: 0
+    access: ["local"]
+    num_bufs: 51200
+    buf_size: 1088          # 1024 int8 samples + header/padding headroom
+
+interfaces:
+  - name: "rx_instrument"
+    address: "<NIC_PCIE_ADDR_OR_IFACE>"   # e.g. 0000:03:00.0  (fill per Spark)
+    socket:
+      # The instrument (or, in bring-up, a loopback source) connects here.
+      # tcp:// selects the Linux TCP engine; no NIC privileges required.
+      local_addr: "tcp://0.0.0.0:5000"
+      remote_addr: "tcp://<INSTRUMENT_TX_HOST>:5000"
+    rx:
+      queues:
+        - name: "rxq0"
+          id: 0
+          cpu_core: "8"
+          batch_size: 1024
+          memory_regions: ["RX_PINNED"]
+      # Reorder + dtype-convert on ingest. This is DAQIRI doing the reorder and
+      # the quantize (float -> int8) our edge/reduce.py simulates. Compression
+      # is NOT here — that stays our add-on in the adapter's forward path.
+      reorder_configs:
+        - name: "rx_reorder_int8"
+          reorder_engine: "sw"          # software reorder (CPU output region)
+          memory_region: "RX_PINNED"
+          method: "seq_packets_per_batch"
+          packets_per_batch: 64         # one "window" == one aggregate burst
+          data_types:
+            input: "fp32"               # instrument samples arrive float32
+            output: "int8"              # dtype-convert (quantize) on reorder
+          missing_action: "passthrough" # emit partial batch with a missing bitmap
+          timeout_us: 2000

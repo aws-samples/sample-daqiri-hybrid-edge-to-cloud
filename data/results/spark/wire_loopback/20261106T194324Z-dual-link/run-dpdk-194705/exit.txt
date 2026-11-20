@@ -1,0 +1,2 @@
+linkA exit=1
+linkB exit=1

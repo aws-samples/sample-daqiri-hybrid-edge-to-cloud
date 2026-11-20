@@ -1,0 +1,517 @@
+[INFO] /workspace/daqiri/src/../include/daqiri/common.h:1983: Finished reading DAQIRI configuration
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:5992: Config validated successfully
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:157: Hugepage preflight OK: 2048 MiB free, ~761 MiB required (0 kind:HUGE MRs=0 MiB, 2 dummy queue(s)=569 MiB, 4 pool overhead=128 MiB, EAL fixed=64 MiB)
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2296: Attempting to use 2 ports for high-speed network
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2306: Setting DPDK log level to: Info
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2369: DPDK EAL arguments: operator --file-prefix=izwymyygkm -l 1,18,19 --log-level=error --log-level=pmd.net.mlx5:info --iova-mode=va -a 0002:01:00.0,txq_inline_max=0,dv_flow_en=2 -a 0002:01:00.1,txq_inline_max=0,dv_flow_en=2 
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2394: tx_port (0002:01:00.0): identified as port 0
+[WARN] /workspace/daqiri/src/net_pause.cpp:198: Flow control: port 0 (enP2p1s0f0np0) has 802.3x pause enabled (rx on, tx on). A paused link idles instead of dropping, so this can prevent achieving higher rates with no drop counter to reveal it. Disable both directions with 'ethtool -A enP2p1s0f0np0 rx off tx off' if this link is meant to be lossy; leave it on for lossless RoCE/PFC fabrics and for peers that cannot absorb line rate, where disabling it turns the throttling into drops.
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2394: rx_port (0002:01:00.1): identified as port 1
+[WARN] /workspace/daqiri/src/net_pause.cpp:198: Flow control: port 1 (enP2p1s0f1np1) has 802.3x pause enabled (rx on, tx on). A paused link idles instead of dropping, so this can prevent achieving higher rates with no drop counter to reveal it. Disable both directions with 'ethtool -A enP2p1s0f1np1 rx off tx off' if this link is meant to be lossy; leave it on for lossless RoCE/PFC fabrics and for peers that cannot absorb line rate, where disabling it turns the throttling into drops.
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2408: Creating dummy RX and TX queues
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2118: Port 0 has no RX queues. Creating dummy queue.
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2151: Port 1 has no TX queues. Creating dummy queue.
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2026: Adjusting buffer size to 9228 for headroom
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2026: Adjusting buffer size to 9228 for headroom
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2026: Adjusting buffer size to 8192 for headroom
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2026: Adjusting buffer size to 8192 for headroom
+[INFO] /workspace/daqiri/src/engine.cpp:876: Registering memory regions
+[INFO] /workspace/daqiri/src/engine.cpp:1147: Successfully allocated memory region MR_Unused_TX_P1 at 0x100da0000 type 2 with 9100 bytes (32768 elements @ 9228 bytes total 302383104)
+[INFO] /workspace/daqiri/src/engine.cpp:1147: Successfully allocated memory region MR_Unused_P0 at 0x112fa0000 type 2 with 9100 bytes (32768 elements @ 9228 bytes total 302383104)
+[INFO] /workspace/daqiri/src/engine.cpp:1147: Successfully allocated memory region Data_RX_GPU at 0xe5ba60000000 type 1 with 8064 bytes (51200 elements @ 8192 bytes total 419430400)
+[INFO] /workspace/daqiri/src/engine.cpp:1147: Successfully allocated memory region Data_TX_GPU at 0xe5ba40000000 type 1 with 8064 bytes (51200 elements @ 8192 bytes total 419430400)
+[INFO] /workspace/daqiri/src/engine.cpp:1159: Finished allocating memory regions
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:426: Successfully registered external memory for Data_TX_GPU
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:426: Successfully registered external memory for Data_RX_GPU
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2449: DPDK init (0002:01:00.0) -- RX: ENABLED TX: ENABLED
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2471: Configuring RX queue: UNUSED_P0_Q0 (0) on port 0
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2499: Created mempool RXP_P0_Q0_MR0 : mbufs=32768 elsize=9228 ptr=0x10052a480
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2586: Configuring TX queue: tx_q_0 (0) on port 0
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2607: Created mempool TXP_P0_Q0_MR0 : mbufs=51200 elsize=8064 ptr=0x10054d400
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2638: Max frame needed - RX: 0 TX: 8064
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2657: Setting port config for port 0 mtu:8046
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2671: Enabling RX scatter offload for single-segment RX queues (min buffer size: 9100)
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2722: Initializing port 0 with 1 RX queues and 1 TX queues...
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2741: Port 0 not in isolation mode
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2755: Successfully configured ethdev
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2767: Successfully set descriptors to 8192/8192
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2783: Setting up port:0, queue:0, Num scatter:1 pool:0x10052a480
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2804: Successfully setup RX port 0 queue 0
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2826: Successfully set up TX queue 0/0
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2831: Enabling promiscuous mode for port 0
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2845: Successfully started port 0
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2848: Port 0, MAC address: 02:00:00:00:00:03
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:5558: Applying tx_eth_src offload for port 0
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2449: DPDK init (0002:01:00.1) -- RX: ENABLED TX: ENABLED
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2471: Configuring RX queue: rx_q_0 (0) on port 1
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2499: Created mempool RXP_P1_Q0_MR0 : mbufs=51200 elsize=8192 ptr=0x112e4bd80
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2511: Max packet size needed for RX: 8064
+[INFO] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2586: Configuring TX queue: UNUSED_TX_P1_Q0 (0) on port 1
+[CRITICAL] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:2602: Could not create external memory mempool
+ETHDEV: Cannot close started device (port 0)
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_465
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_464
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_463
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_462
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_461
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_460
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_459
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_458
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_457
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_456
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_455
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_454
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_453
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_452
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_451
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_450
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_449
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_448
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_447
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_446
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_445
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_444
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_443
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_442
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_441
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_440
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_439
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_438
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_437
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_436
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_435
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_434
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_433
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_432
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_431
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_430
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_429
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_428
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_427
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_426
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_425
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_424
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_423
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_422
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_421
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_420
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_419
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_418
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_417
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_416
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_415
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_414
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_413
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_412
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_411
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_410
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_409
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_408
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_407
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_406
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_405
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_404
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_403
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_402
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_401
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_400
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_399
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_398
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_397
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_396
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_395
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_394
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_393
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_392
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_391
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_390
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_389
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_388
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_387
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_386
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_385
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_384
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_383
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_382
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_381
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_380
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_379
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_378
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_377
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_376
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_375
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_374
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_373
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_372
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_371
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_370
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_369
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_368
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_367
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_366
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_365
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_364
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_363
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_362
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_361
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_360
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_359
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_358
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_357
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_356
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_355
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_354
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_353
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_352
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_351
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_350
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_349
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_348
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_347
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_346
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_345
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_344
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_343
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_342
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_341
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_340
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_339
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_338
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_337
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_336
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_335
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_334
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_333
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_332
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_331
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_330
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_329
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_328
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_327
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_326
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_325
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_324
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_323
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_322
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_321
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_320
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_319
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_318
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_317
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_316
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_315
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_314
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_313
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_312
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_311
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_310
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_309
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_308
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_307
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_306
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_305
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_304
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_303
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_302
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_301
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_300
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_299
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_298
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_297
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_296
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_295
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_294
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_293
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_292
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_291
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_290
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_289
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_288
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_287
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_286
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_285
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_284
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_283
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_282
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_281
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_280
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_279
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_278
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_277
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_276
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_275
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_274
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_273
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_272
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_271
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_270
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_269
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_268
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_267
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_266
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_265
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_264
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_263
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_262
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_261
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_260
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_259
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_258
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_257
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_256
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_255
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_254
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_253
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_252
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_251
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_250
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_249
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_248
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_247
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_246
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_245
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_244
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_243
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_242
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_241
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_240
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_239
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_238
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_237
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_236
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_235
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_234
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_233
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_232
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_231
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_230
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_229
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_228
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_227
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_226
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_225
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_224
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_223
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_222
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_221
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_220
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_219
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_218
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_217
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_216
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_215
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_214
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_213
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_212
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_211
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_210
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_209
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_208
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_207
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_206
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_205
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_204
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_203
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_202
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_201
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_200
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_199
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_198
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_197
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_196
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_195
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_194
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_193
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_192
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_191
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_190
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_189
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_188
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_187
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_186
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_185
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_184
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_183
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_182
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_181
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_180
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_179
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_178
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_177
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_176
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_175
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_174
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_173
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_172
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_171
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_170
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_169
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_168
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_167
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_166
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_165
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_164
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_163
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_162
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_161
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_160
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_159
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_158
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_157
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_156
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_155
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_154
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_153
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_152
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_151
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_150
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_149
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_148
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_147
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_146
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_145
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_144
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_143
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_142
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_141
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_140
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_139
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_138
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_137
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_136
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_135
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_134
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_133
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_132
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_131
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_130
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_129
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_128
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_127
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_126
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_125
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_124
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_123
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_122
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_121
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_120
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_119
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_118
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_117
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_116
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_115
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_114
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_113
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_112
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_111
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_110
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_109
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_108
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_107
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_106
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_105
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_104
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_103
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_102
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_101
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_100
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_99
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_98
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_97
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_96
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_95
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_94
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_93
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_92
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_91
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_90
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_89
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_88
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_87
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_86
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_85
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_84
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_83
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_82
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_81
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_80
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_79
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_78
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_77
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_76
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_75
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_74
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_73
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_72
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_71
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_70
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_69
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_68
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_67
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_66
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_65
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_64
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_63
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_62
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_61
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_60
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_59
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_58
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_57
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_56
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_55
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_54
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_53
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_52
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_51
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_50
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_49
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_48
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_47
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_46
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_45
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_44
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_43
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_42
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_41
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_40
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_39
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_38
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_37
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_36
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_35
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_34
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_33
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_32
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_31
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_30
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_29
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_28
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_27
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_26
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_25
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_24
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_23
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_22
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_21
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_20
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_19
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_18
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_17
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_16
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_15
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_14
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_13
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_12
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_11
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_10
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_9
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_8
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_7
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_6
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_5
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_2
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_1
+[INFO] /workspace/daqiri/src/engine_dpdk.cpp:249: Removed leftover hugepage file /dev/hugepages/izwymyygkmmap_0
+[CRITICAL] /workspace/daqiri/src/engines/dpdk/daqiri_dpdk_engine.cpp:1945: Failed to initialize DPDK
+daqiri_init failed

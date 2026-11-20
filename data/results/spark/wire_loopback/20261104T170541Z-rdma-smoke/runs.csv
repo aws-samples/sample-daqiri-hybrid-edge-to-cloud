@@ -1,0 +1,4 @@
+platform,lang,backend,post_process,payload,batch,observed_max_rx_burst,pairs,target_gbps,rep,seconds,packets,bytes,pps,gbps,rx_gbps,drops,drops_kind,cpu_master_core,cpu_tx_core,cpu_rx_core,cpu_master_pct,cpu_tx_pct,cpu_rx_pct,gpu_sm_pct,gpu_mem_pct,post_process_gemm_dim,post_process_sync
+dgx-spark,cpp,rdma,none,8000000,1,0,1,0,1,30.1165,50566,404528000000,1679,107.457,107.457,0,rdma-cqe-error,8,17,19,3.5,76.0,1.4,0.0,0.0,1024,default
+dgx-spark,cpp,rdma,none,8000000,1,0,1,0,2,30.1203,50767,406136000000,1685,107.870,107.870,0,rdma-cqe-error,8,17,19,0.5,75.7,1.4,0.0,0.0,1024,default
+dgx-spark,cpp,rdma,none,8000000,1,0,1,0,3,30.1279,50748,405984000000,1684,107.803,107.803,0,rdma-cqe-error,8,17,19,0.4,75.5,1.3,0.0,0.0,1024,default

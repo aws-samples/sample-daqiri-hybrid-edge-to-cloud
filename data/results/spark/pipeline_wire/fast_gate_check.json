@@ -1,0 +1,26 @@
+{
+ "bundles": [
+  {
+   "bundle": "v0 (4 known classes)",
+   "windows": 2048,
+   "action_mismatches": 0,
+   "raw_mismatches_incl_class_guess_on_escalated": 8,
+   "escalated_fp32": 512,
+   "escalated_fast": 512,
+   "mean_confidence_abs_diff": 0.00011,
+   "max_confidence_abs_diff": 0.0012,
+   "fast_warmup_ms": 12003.252
+  },
+  {
+   "bundle": "v1 (4 known + novel)",
+   "windows": 2048,
+   "action_mismatches": 0,
+   "raw_mismatches_incl_class_guess_on_escalated": 0,
+   "escalated_fp32": 0,
+   "escalated_fast": 0,
+   "mean_confidence_abs_diff": 0.0,
+   "max_confidence_abs_diff": 0.0001,
+   "fast_warmup_ms": 4805.361
+  }
+ ]
+}

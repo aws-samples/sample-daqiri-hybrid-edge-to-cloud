@@ -1,0 +1,33 @@
+{
+  "mode": "live",
+  "registry_run_id": "registry-fticr-metab-1794883983",
+  "run1": {
+    "model": "clf-1794884043-e77d076c",
+    "gate_engine": "cnn",
+    "source": "DAQIRI UDP RX",
+    "escalation_rate": "25%",
+    "local_escalated": "30 / 10",
+    "known_accuracy": "30 of 30",
+    "novel": "10 escalated, 0 correct at edge, of 10",
+    "gate_latency": "0.338 / 0.469 ms",
+    "datagrams": "1280 / 1280, 0 dropped"
+  },
+  "run2": {
+    "model": "clf-1794884105-de4882a2",
+    "gate_engine": "cnn",
+    "source": "DAQIRI UDP RX",
+    "escalation_rate": "0%",
+    "local_escalated": "40 / 0",
+    "known_accuracy": "30 of 30",
+    "novel": "0 escalated, 10 correct at edge, of 10",
+    "gate_latency": "0.337 / 0.626 ms",
+    "datagrams": "1280 / 1280, 0 dropped"
+  },
+  "outer_loop": {
+    "cycle_id": "c1794883983-demo",
+    "verdicts": "10 of 10 correct (novel recall 1.0, precision 1.0)",
+    "reasoner": "bedrock:us.anthropic.claude-sonnet-5-5",
+    "retrain": "2.391 s on cuda",
+    "test_accuracy": 1.0
+  }
+}

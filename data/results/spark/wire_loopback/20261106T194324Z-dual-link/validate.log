@@ -1,0 +1,32 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 13.1.0
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+socket dpdk ibverbs
+--- /cfg/linkA-dpdk.yaml
+[INFO] /workspace/daqiri/src/../include/daqiri/common.h:1983: Finished reading DAQIRI configuration
+/cfg/linkA-dpdk.yaml: valid
+exit=0
+--- /cfg/linkA-ibverbs.yaml
+[INFO] /workspace/daqiri/src/../include/daqiri/common.h:1983: Finished reading DAQIRI configuration
+/cfg/linkA-ibverbs.yaml: valid
+exit=0
+--- /cfg/linkB-dpdk.yaml
+/cfg/linkB-dpdk.yaml: valid
+[INFO] /workspace/daqiri/src/../include/daqiri/common.h:1983: Finished reading DAQIRI configuration
+exit=0
+--- /cfg/linkB-ibverbs.yaml
+/cfg/linkB-ibverbs.yaml: valid
+[INFO] /workspace/daqiri/src/../include/daqiri/common.h:1983: Finished reading DAQIRI configuration
+exit=0

@@ -1,0 +1,18 @@
+DAQIRI fba62da (image daqiri:main-bench, built from 3ce12e9; delta is skill metadata only)
+Single DGX Spark, p0<->p1 200G cable, two links in parallel:
+  link A: 0000:01:00.0 (p0) -> 0000:01:00.1 (p1), cores txq16 rxq17 txw5 rxw6
+  link B: 0002:01:00.0 (p0) -> 0002:01:00.1 (p1), cores txq18 rxq19 txw7 rxw8
+Configs: gen_daqiri_config.py raw-pair (commands.txt); all 4 pass daqiri_config_validate.
+ibverbs, 8000 B payload, 30 s, host_pinned, pause on, no CPU isolation:
+  Wire (mlnx_perf p0 TX / p1 RX, 26 stable 1 s samples): 201.7 Gb/s mean (201.3-203.2)
+  App: link A 99.6 + link B 99.6 = 199.2 Gb/s
+  PHY packets p0 TX = p1 RX = 92,748,813; discards 0; out_of_buffer 0; pause frames 0
+  cqe_errors 0, app_ring_full_drops 0, handoff_full_drops 0
+DPDK: two concurrent processes fail at RX mempool creation (hugepage pool 1024 x 2M);
+  single link A alone: exit 0, 88.6 Gb/s app (10 s).
+Publication edits: port MAC addresses replaced with 02:00:00:00:00:01 (link A TX, p0),
+  :02 (link A RX, p1), :03 (link B TX, p0), :04 (link B RX, p1); the output directory is
+  written as $OUT. Read your own MACs from /sys/class/net/<netdev>/address.
+Reproduce: generate the four configs with commands.txt (DAQIRI checkout root), then in a
+  privileged container with /dev/hugepages mounted and $OUT mounted at /cfg:
+  bash /cfg/run.sh ibverbs 30   (runs link A and link B concurrently, captures PHY counters)

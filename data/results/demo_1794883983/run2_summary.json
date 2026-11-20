@@ -1,0 +1,90 @@
+{
+  "run_id": "r2-1794883983",
+  "data": "synthetic spectra (instrument/spectra.py)",
+  "width": 512,
+  "packets_per_window": 32,
+  "source": "DAQIRI UDP RX",
+  "windows": 40,
+  "local": 40,
+  "escalated": 0,
+  "escalation_rate": 0.0,
+  "per_class": {
+    "0": {
+      "windows": 8,
+      "local": 8,
+      "escalated": 0,
+      "local_correct": 8,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "1": {
+      "windows": 8,
+      "local": 8,
+      "escalated": 0,
+      "local_correct": 8,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "2": {
+      "windows": 7,
+      "local": 7,
+      "escalated": 0,
+      "local_correct": 7,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "3": {
+      "windows": 7,
+      "local": 7,
+      "escalated": 0,
+      "local_correct": 7,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    },
+    "4": {
+      "windows": 10,
+      "local": 10,
+      "escalated": 0,
+      "local_correct": 10,
+      "local_accuracy": 1.0,
+      "edge_correct_rate": 1.0
+    }
+  },
+  "gate_latency_ms": {
+    "p50": 0.337,
+    "p95": 0.626,
+    "max": 1.0,
+    "warmup_excluded_ms": 275.599
+  },
+  "model_id_before": "clf-1794884105-de4882a2",
+  "model_id_after": "clf-1794884105-de4882a2",
+  "model_reply": {
+    "result": "no_update",
+    "model_id": "clf-1794884105-de4882a2"
+  },
+  "pull_first": {
+    "result": "applied",
+    "model_id": "clf-1794884105-de4882a2",
+    "sha256": "3197faa374a166d7d4aa715e14606dba736fb1af59f11a87d51f270649d074ff"
+  },
+  "device": "cuda",
+  "elapsed_s": 0.136,
+  "gate_engine": "cnn",
+  "gate_thresholds": {
+    "confidence_gate": 0.9,
+    "similarity_threshold": 0.8
+  },
+  "decisions_log": "/work/out/r2-1794883983/r2-1794883983_decisions.jsonl",
+  "bootstrap_local": false,
+  "daqiri_rx": {
+    "packets": 1280,
+    "bytes": 2631680,
+    "bad_datagrams": 0,
+    "duplicates": 0,
+    "partial_windows": 0,
+    "missing_windows": 0,
+    "bursts": 40,
+    "first_packet_s": 0.021,
+    "rx_elapsed_s": 0.113
+  }
+}

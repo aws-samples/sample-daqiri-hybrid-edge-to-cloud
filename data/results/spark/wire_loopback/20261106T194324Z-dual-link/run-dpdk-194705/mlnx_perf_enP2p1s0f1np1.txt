@@ -1,0 +1,597 @@
+/usr/bin/mlnx_perf:95: SyntaxWarning: invalid escape sequence '\d'
+  m = re.match("tx(\d+)_bytes", key)
+/usr/bin/mlnx_perf:138: SyntaxWarning: invalid escape sequence '\d'
+  m = re.match("tx_prio_?(\d+)_bytes", key)
+/usr/bin/mlnx_perf:144: SyntaxWarning: invalid escape sequence '\d'
+  m = re.match("tx_prio_?(\d+)_packets", key)
+Initializing mlnx_perf...
+Sampling started.
+       rx_steer_missed_packets: 3
+    rx_vport_multicast_packets: 3
+      rx_vport_multicast_bytes: 282 Bps              = 0 Mbps              
+                tx_packets_phy: 1
+                rx_packets_phy: 2
+                  tx_bytes_phy: 66 Bps               = 0 Mbps              
+                  rx_bytes_phy: 228 Bps              = 0 Mbps              
+              tx_multicast_phy: 1
+              rx_multicast_phy: 2
+        rx_65_to_127_bytes_phy: 2
+                rx_prio0_bytes: 228 Bps              = 0 Mbps              
+              rx_prio0_packets: 2
+                tx_prio0_bytes: 66 Bps               = 0 Mbps              
+              tx_prio0_packets: 1
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 1                    Tran/sec = 100.00%
+--------
+                    rx_packets: 4
+                      rx_bytes: 874 Bps              = 0 Mbps              
+              rx_csum_complete: 4
+                     ch_events: 4
+                       ch_poll: 4
+                        ch_arm: 4
+       rx_steer_missed_packets: 3
+    rx_vport_multicast_packets: 5
+      rx_vport_multicast_bytes: 496 Bps              = 0 Mbps              
+    rx_vport_broadcast_packets: 2
+      rx_vport_broadcast_bytes: 660 Bps              = 0 Mbps              
+                tx_packets_phy: 2
+                rx_packets_phy: 5
+                  tx_bytes_phy: 445 Bps              = 0 Mbps              
+                  rx_bytes_phy: 739 Bps              = 0 Mbps              
+              tx_multicast_phy: 1
+              tx_broadcast_phy: 1
+              rx_multicast_phy: 4
+              rx_broadcast_phy: 1
+        rx_65_to_127_bytes_phy: 4
+       rx_256_to_511_bytes_phy: 1
+                rx_prio0_bytes: 739 Bps              = 0 Mbps              
+              rx_prio0_packets: 5
+                tx_prio0_bytes: 445 Bps              = 0 Mbps              
+              tx_prio0_packets: 2
+                    ch8_events: 1
+                      ch8_poll: 1
+                       ch8_arm: 1
+                   ch16_events: 1
+                     ch16_poll: 1
+                      ch16_arm: 1
+                   ch19_events: 2
+                     ch19_poll: 2
+                      ch19_arm: 2
+                   rx8_packets: 1
+                     rx8_bytes: 107 Bps              = 0 Mbps              
+             rx8_csum_complete: 1
+                  rx16_packets: 1
+                    rx16_bytes: 107 Bps              = 0 Mbps              
+            rx16_csum_complete: 1
+                  rx19_packets: 2
+                    rx19_bytes: 660 Bps              = 0 Mbps              
+            rx19_csum_complete: 2
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 2                    Tran/sec = 100.00%
+--------
+                    tx_packets: 1
+                      tx_bytes: 62 Bps               = 0 Mbps              
+                 tx_mpwqe_blks: 1
+                 tx_mpwqe_pkts: 1
+                  tx_csum_none: 1
+                       tx_cqes: 1
+                     ch_events: 1
+                       ch_poll: 1
+                        ch_arm: 1
+       rx_steer_missed_packets: 2
+    rx_vport_multicast_packets: 2
+      rx_vport_multicast_bytes: 124 Bps              = 0 Mbps              
+    tx_vport_multicast_packets: 1
+      tx_vport_multicast_bytes: 62 Bps               = 0 Mbps              
+                tx_packets_phy: 1
+                rx_packets_phy: 1
+                  tx_bytes_phy: 66 Bps               = 0 Mbps              
+                  rx_bytes_phy: 66 Bps               = 0 Mbps              
+              tx_multicast_phy: 1
+              rx_multicast_phy: 1
+        rx_65_to_127_bytes_phy: 1
+                rx_prio0_bytes: 66 Bps               = 0 Mbps              
+              rx_prio0_packets: 1
+                tx_prio0_bytes: 66 Bps               = 0 Mbps              
+              tx_prio0_packets: 1
+                    ch3_events: 1
+                      ch3_poll: 1
+                       ch3_arm: 1
+                   tx3_packets: 1
+                     tx3_bytes: 62 Bps               = 0 Mbps              
+                tx3_mpwqe_blks: 1
+                tx3_mpwqe_pkts: 1
+                 tx3_csum_none: 1
+                      tx3_cqes: 1
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 1                    Tran/sec = 100.00%
+--------
+                    rx_packets: 1
+                      rx_bytes: 107 Bps              = 0 Mbps              
+                    tx_packets: 2
+                      tx_bytes: 437 Bps              = 0 Mbps              
+                 tx_mpwqe_blks: 2
+                 tx_mpwqe_pkts: 2
+              rx_csum_complete: 1
+                  tx_csum_none: 1
+               tx_csum_partial: 1
+                       tx_cqes: 2
+                     ch_events: 3
+                       ch_poll: 3
+                        ch_arm: 3
+    rx_vport_multicast_packets: 2
+      rx_vport_multicast_bytes: 214 Bps              = 0 Mbps              
+    tx_vport_multicast_packets: 1
+      tx_vport_multicast_bytes: 107 Bps              = 0 Mbps              
+    rx_vport_broadcast_packets: 1
+      rx_vport_broadcast_bytes: 330 Bps              = 0 Mbps              
+    tx_vport_broadcast_packets: 1
+      tx_vport_broadcast_bytes: 330 Bps              = 0 Mbps              
+                tx_packets_phy: 2
+                rx_packets_phy: 1
+                  tx_bytes_phy: 445 Bps              = 0 Mbps              
+                  rx_bytes_phy: 111 Bps              = 0 Mbps              
+              tx_multicast_phy: 1
+              tx_broadcast_phy: 1
+              rx_multicast_phy: 1
+        rx_65_to_127_bytes_phy: 1
+         rx_corrected_bits_phy: 2
+             rx_err_lane_2_phy: 2
+                rx_prio0_bytes: 111 Bps              = 0 Mbps              
+              rx_prio0_packets: 1
+                tx_prio0_bytes: 445 Bps              = 0 Mbps              
+              tx_prio0_packets: 2
+                    ch4_events: 2
+                      ch4_poll: 2
+                       ch4_arm: 2
+                   ch13_events: 1
+                     ch13_poll: 1
+                      ch13_arm: 1
+                  rx13_packets: 1
+                    rx13_bytes: 107 Bps              = 0 Mbps              
+            rx13_csum_complete: 1
+                   tx4_packets: 2
+                     tx4_bytes: 437 Bps              = 0 Mbps              
+              tx4_csum_partial: 1
+                tx4_mpwqe_blks: 2
+                tx4_mpwqe_pkts: 2
+                 tx4_csum_none: 1
+                      tx4_cqes: 2
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 2                    Tran/sec = 100.00%
+--------
+                    rx_packets: 1
+                      rx_bytes: 330 Bps              = 0 Mbps              
+              rx_csum_complete: 1
+                     ch_events: 1
+                       ch_poll: 1
+                        ch_arm: 1
+    rx_vport_broadcast_packets: 1
+      rx_vport_broadcast_bytes: 330 Bps              = 0 Mbps              
+                rx_packets_phy: 1
+                  rx_bytes_phy: 334 Bps              = 0 Mbps              
+              rx_broadcast_phy: 1
+       rx_256_to_511_bytes_phy: 1
+                rx_prio0_bytes: 334 Bps              = 0 Mbps              
+              rx_prio0_packets: 1
+                   ch19_events: 1
+                     ch19_poll: 1
+                      ch19_arm: 1
+                  rx19_packets: 1
+                    rx19_bytes: 330 Bps              = 0 Mbps              
+            rx19_csum_complete: 1
+--------
+         rx_corrected_bits_phy: 4
+             rx_err_lane_2_phy: 4
+--------
+         rx_corrected_bits_phy: 2
+             rx_err_lane_2_phy: 2
+--------
+                    rx_packets: 2
+                      rx_bytes: 214 Bps              = 0 Mbps              
+              rx_csum_complete: 2
+                     ch_events: 2
+                       ch_poll: 2
+                        ch_arm: 2
+    rx_vport_multicast_packets: 2
+      rx_vport_multicast_bytes: 214 Bps              = 0 Mbps              
+                tx_packets_phy: 1
+                rx_packets_phy: 1
+                  tx_bytes_phy: 111 Bps              = 0 Mbps              
+                  rx_bytes_phy: 111 Bps              = 0 Mbps              
+              tx_multicast_phy: 1
+              rx_multicast_phy: 1
+        rx_65_to_127_bytes_phy: 1
+                rx_prio0_bytes: 111 Bps              = 0 Mbps              
+              rx_prio0_packets: 1
+                tx_prio0_bytes: 111 Bps              = 0 Mbps              
+              tx_prio0_packets: 1
+                    ch8_events: 1
+                      ch8_poll: 1
+                       ch8_arm: 1
+                   ch16_events: 1
+                     ch16_poll: 1
+                      ch16_arm: 1
+                   rx8_packets: 1
+                     rx8_bytes: 107 Bps              = 0 Mbps              
+             rx8_csum_complete: 1
+                  rx16_packets: 1
+                    rx16_bytes: 107 Bps              = 0 Mbps              
+            rx16_csum_complete: 1
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 1                    Tran/sec = 100.00%
+--------
+                    rx_packets: 5
+                      rx_bytes: 1,406 Bps            = 0.1 Mbps            
+                    tx_packets: 1
+                      tx_bytes: 250 Bps              = 0 Mbps              
+                 tx_mpwqe_blks: 1
+                 tx_mpwqe_pkts: 1
+                  rx_csum_none: 3
+              rx_csum_complete: 2
+                  tx_csum_none: 1
+                       tx_cqes: 1
+                     ch_events: 4
+                       ch_poll: 4
+                        ch_arm: 4
+       rx_steer_missed_packets: 2
+    rx_vport_multicast_packets: 6
+      rx_vport_multicast_bytes: 1,120 Bps            = 0 Mbps              
+    tx_vport_multicast_packets: 1
+      tx_vport_multicast_bytes: 250 Bps              = 0 Mbps              
+    rx_vport_broadcast_packets: 2
+      rx_vport_broadcast_bytes: 660 Bps              = 0 Mbps              
+                tx_packets_phy: 4
+                rx_packets_phy: 4
+                  tx_bytes_phy: 906 Bps              = 0 Mbps              
+                  rx_bytes_phy: 906 Bps              = 0 Mbps              
+              tx_multicast_phy: 3
+              tx_broadcast_phy: 1
+              rx_multicast_phy: 3
+              rx_broadcast_phy: 1
+        rx_65_to_127_bytes_phy: 1
+       rx_128_to_255_bytes_phy: 2
+       rx_256_to_511_bytes_phy: 1
+                rx_prio0_bytes: 906 Bps              = 0 Mbps              
+              rx_prio0_packets: 4
+                tx_prio0_bytes: 906 Bps              = 0 Mbps              
+              tx_prio0_packets: 4
+                    ch0_events: 1
+                      ch0_poll: 1
+                       ch0_arm: 1
+                    ch7_events: 1
+                      ch7_poll: 1
+                       ch7_arm: 1
+                   ch19_events: 2
+                     ch19_poll: 2
+                      ch19_arm: 2
+                   rx0_packets: 3
+                     rx0_bytes: 746 Bps              = 0 Mbps              
+                 rx0_csum_none: 3
+                  rx19_packets: 2
+                    rx19_bytes: 660 Bps              = 0 Mbps              
+            rx19_csum_complete: 2
+                   tx7_packets: 1
+                     tx7_bytes: 250 Bps              = 0 Mbps              
+                tx7_mpwqe_blks: 1
+                tx7_mpwqe_pkts: 1
+                 tx7_csum_none: 1
+                      tx7_cqes: 1
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 4                    Tran/sec = 100.00%
+--------
+                    rx_packets: 1
+                      rx_bytes: 107 Bps              = 0 Mbps              
+                    tx_packets: 2
+                      tx_bytes: 169 Bps              = 0 Mbps              
+                 tx_mpwqe_blks: 2
+                 tx_mpwqe_pkts: 2
+              rx_csum_complete: 1
+                  tx_csum_none: 1
+               tx_csum_partial: 1
+                       tx_cqes: 2
+                     ch_events: 3
+                       ch_poll: 3
+                        ch_arm: 3
+       rx_steer_missed_packets: 2
+    rx_vport_multicast_packets: 4
+      rx_vport_multicast_bytes: 338 Bps              = 0 Mbps              
+    tx_vport_multicast_packets: 2
+      tx_vport_multicast_bytes: 169 Bps              = 0 Mbps              
+                tx_packets_phy: 2
+                rx_packets_phy: 2
+                  tx_bytes_phy: 177 Bps              = 0 Mbps              
+                  rx_bytes_phy: 177 Bps              = 0 Mbps              
+              tx_multicast_phy: 2
+              rx_multicast_phy: 2
+        rx_65_to_127_bytes_phy: 2
+                rx_prio0_bytes: 177 Bps              = 0 Mbps              
+              rx_prio0_packets: 2
+                tx_prio0_bytes: 177 Bps              = 0 Mbps              
+              tx_prio0_packets: 2
+                    ch4_events: 1
+                      ch4_poll: 1
+                       ch4_arm: 1
+                    ch6_events: 1
+                      ch6_poll: 1
+                       ch6_arm: 1
+                   ch13_events: 1
+                     ch13_poll: 1
+                      ch13_arm: 1
+                  rx13_packets: 1
+                    rx13_bytes: 107 Bps              = 0 Mbps              
+            rx13_csum_complete: 1
+                   tx4_packets: 1
+                     tx4_bytes: 62 Bps               = 0 Mbps              
+                tx4_mpwqe_blks: 1
+                tx4_mpwqe_pkts: 1
+                 tx4_csum_none: 1
+                      tx4_cqes: 1
+                   tx6_packets: 1
+                     tx6_bytes: 107 Bps              = 0 Mbps              
+              tx6_csum_partial: 1
+                tx6_mpwqe_blks: 1
+                tx6_mpwqe_pkts: 1
+                      tx6_cqes: 1
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 2                    Tran/sec = 100.00%
+--------
+                    tx_packets: 1
+                      tx_bytes: 330 Bps              = 0 Mbps              
+                 tx_mpwqe_blks: 1
+                 tx_mpwqe_pkts: 1
+                  tx_csum_none: 1
+                       tx_cqes: 1
+                     ch_events: 1
+                       ch_poll: 1
+                        ch_arm: 1
+    rx_vport_broadcast_packets: 1
+      rx_vport_broadcast_bytes: 330 Bps              = 0 Mbps              
+    tx_vport_broadcast_packets: 1
+      tx_vport_broadcast_bytes: 330 Bps              = 0 Mbps              
+                tx_packets_phy: 1
+                  tx_bytes_phy: 334 Bps              = 0 Mbps              
+              tx_broadcast_phy: 1
+                tx_prio0_bytes: 334 Bps              = 0 Mbps              
+              tx_prio0_packets: 1
+                    ch4_events: 1
+                      ch4_poll: 1
+                       ch4_arm: 1
+                   tx4_packets: 1
+                     tx4_bytes: 330 Bps              = 0 Mbps              
+                tx4_mpwqe_blks: 1
+                tx4_mpwqe_pkts: 1
+                 tx4_csum_none: 1
+                      tx4_cqes: 1
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 1                    Tran/sec = 100.00%
+--------
+                    rx_packets: 1
+                      rx_bytes: 330 Bps              = 0 Mbps              
+              rx_csum_complete: 1
+                     ch_events: 1
+                       ch_poll: 1
+                        ch_arm: 1
+    rx_vport_broadcast_packets: 1
+      rx_vport_broadcast_bytes: 330 Bps              = 0 Mbps              
+                rx_packets_phy: 1
+                  rx_bytes_phy: 334 Bps              = 0 Mbps              
+              rx_broadcast_phy: 1
+       rx_256_to_511_bytes_phy: 1
+                rx_prio0_bytes: 334 Bps              = 0 Mbps              
+              rx_prio0_packets: 1
+                   ch19_events: 1
+                     ch19_poll: 1
+                      ch19_arm: 1
+                  rx19_packets: 1
+                    rx19_bytes: 330 Bps              = 0 Mbps              
+            rx19_csum_complete: 1
+--------
+         rx_corrected_bits_phy: 2
+             rx_err_lane_2_phy: 2
+--------
+         rx_corrected_bits_phy: 2
+             rx_err_lane_2_phy: 2
+--------
+                    rx_packets: 2
+                      rx_bytes: 660 Bps              = 0 Mbps              
+              rx_csum_complete: 2
+                     ch_events: 2
+                       ch_poll: 2
+                        ch_arm: 2
+       rx_steer_missed_packets: 6
+    rx_vport_multicast_packets: 6
+      rx_vport_multicast_bytes: 676 Bps              = 0 Mbps              
+    rx_vport_broadcast_packets: 2
+      rx_vport_broadcast_bytes: 660 Bps              = 0 Mbps              
+                tx_packets_phy: 4
+                rx_packets_phy: 4
+                  tx_bytes_phy: 692 Bps              = 0 Mbps              
+                  rx_bytes_phy: 676 Bps              = 0 Mbps              
+              tx_multicast_phy: 3
+              tx_broadcast_phy: 1
+              rx_multicast_phy: 3
+              rx_broadcast_phy: 1
+        rx_65_to_127_bytes_phy: 3
+       rx_256_to_511_bytes_phy: 1
+                rx_prio0_bytes: 676 Bps              = 0 Mbps              
+              rx_prio0_packets: 4
+                tx_prio0_bytes: 692 Bps              = 0 Mbps              
+              tx_prio0_packets: 4
+                   ch19_events: 2
+                     ch19_poll: 2
+                      ch19_arm: 2
+                  rx19_packets: 2
+                    rx19_bytes: 660 Bps              = 0 Mbps              
+            rx19_csum_complete: 2
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 4                    Tran/sec = 100.00%
+--------
+                    rx_packets: 1
+                      rx_bytes: 107 Bps              = 0 Mbps              
+              rx_csum_complete: 1
+                     ch_events: 1
+                       ch_poll: 1
+                        ch_arm: 1
+       rx_steer_missed_packets: 4
+    rx_vport_multicast_packets: 5
+      rx_vport_multicast_bytes: 475 Bps              = 0 Mbps              
+                tx_packets_phy: 4
+                rx_packets_phy: 1
+                  tx_bytes_phy: 405 Bps              = 0 Mbps              
+                  rx_bytes_phy: 90 Bps               = 0 Mbps              
+              tx_multicast_phy: 4
+              rx_multicast_phy: 1
+        rx_65_to_127_bytes_phy: 1
+                rx_prio0_bytes: 90 Bps               = 0 Mbps              
+              rx_prio0_packets: 1
+                tx_prio0_bytes: 405 Bps              = 0 Mbps              
+              tx_prio0_packets: 4
+                    ch8_events: 1
+                      ch8_poll: 1
+                       ch8_arm: 1
+                   rx8_packets: 1
+                     rx8_bytes: 107 Bps              = 0 Mbps              
+             rx8_csum_complete: 1
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 4                    Tran/sec = 100.00%
+--------
+                    rx_packets: 2
+                      rx_bytes: 557 Bps              = 0 Mbps              
+                    tx_packets: 1
+                      tx_bytes: 110 Bps              = 0 Mbps              
+                 tx_mpwqe_blks: 1
+                 tx_mpwqe_pkts: 1
+              rx_csum_complete: 2
+                  tx_csum_none: 1
+                       tx_cqes: 1
+                     ch_events: 3
+                       ch_poll: 3
+                        ch_arm: 3
+       rx_steer_missed_packets: 9
+    rx_vport_multicast_packets: 10
+      rx_vport_multicast_bytes: 1,473 Bps            = 0.1 Mbps            
+    tx_vport_multicast_packets: 1
+      tx_vport_multicast_bytes: 110 Bps              = 0 Mbps              
+    rx_vport_broadcast_packets: 1
+      rx_vport_broadcast_bytes: 330 Bps              = 0 Mbps              
+                tx_packets_phy: 4
+                rx_packets_phy: 7
+                  tx_bytes_phy: 725 Bps              = 0 Mbps              
+                  rx_bytes_phy: 1,122 Bps            = 0 Mbps              
+              tx_multicast_phy: 4
+              rx_multicast_phy: 6
+              rx_broadcast_phy: 1
+        rx_65_to_127_bytes_phy: 5
+       rx_256_to_511_bytes_phy: 2
+                rx_prio0_bytes: 1,122 Bps            = 0 Mbps              
+              rx_prio0_packets: 7
+                tx_prio0_bytes: 725 Bps              = 0 Mbps              
+              tx_prio0_packets: 4
+                    ch8_events: 1
+                      ch8_poll: 1
+                       ch8_arm: 1
+                   ch19_events: 2
+                     ch19_poll: 2
+                      ch19_arm: 2
+                   rx8_packets: 1
+                     rx8_bytes: 227 Bps              = 0 Mbps              
+             rx8_csum_complete: 1
+                  rx19_packets: 1
+                    rx19_bytes: 330 Bps              = 0 Mbps              
+            rx19_csum_complete: 1
+                  tx19_packets: 1
+                    tx19_bytes: 110 Bps              = 0 Mbps              
+               tx19_mpwqe_blks: 1
+               tx19_mpwqe_pkts: 1
+                tx19_csum_none: 1
+                     tx19_cqes: 1
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 4                    Tran/sec = 100.00%
+--------
+                    rx_packets: 1
+                      rx_bytes: 330 Bps              = 0 Mbps              
+                    tx_packets: 1
+                      tx_bytes: 110 Bps              = 0 Mbps              
+                 tx_mpwqe_blks: 1
+                 tx_mpwqe_pkts: 1
+              rx_csum_complete: 1
+                  tx_csum_none: 1
+                       tx_cqes: 1
+                     ch_events: 2
+                       ch_poll: 2
+                        ch_arm: 2
+       rx_steer_missed_packets: 3
+    rx_vport_multicast_packets: 3
+      rx_vport_multicast_bytes: 324 Bps              = 0 Mbps              
+    tx_vport_multicast_packets: 1
+      tx_vport_multicast_bytes: 110 Bps              = 0 Mbps              
+    rx_vport_broadcast_packets: 1
+      rx_vport_broadcast_bytes: 330 Bps              = 0 Mbps              
+                tx_packets_phy: 3
+                rx_packets_phy: 1
+                  tx_bytes_phy: 559 Bps              = 0 Mbps              
+                  rx_bytes_phy: 111 Bps              = 0 Mbps              
+              tx_multicast_phy: 2
+              tx_broadcast_phy: 1
+              rx_multicast_phy: 1
+        rx_65_to_127_bytes_phy: 1
+                rx_prio0_bytes: 111 Bps              = 0 Mbps              
+              rx_prio0_packets: 1
+                tx_prio0_bytes: 559 Bps              = 0 Mbps              
+              tx_prio0_packets: 3
+                   ch18_events: 1
+                     ch18_poll: 1
+                      ch18_arm: 1
+                   ch19_events: 1
+                     ch19_poll: 1
+                      ch19_arm: 1
+                  rx19_packets: 1
+                    rx19_bytes: 330 Bps              = 0 Mbps              
+            rx19_csum_complete: 1
+                  tx18_packets: 1
+                    tx18_bytes: 110 Bps              = 0 Mbps              
+               tx18_mpwqe_blks: 1
+               tx18_mpwqe_pkts: 1
+                tx18_csum_none: 1
+                     tx18_cqes: 1
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 3                    Tran/sec = 100.00%
+--------
+       rx_steer_missed_packets: 4
+    rx_vport_multicast_packets: 4
+      rx_vport_multicast_bytes: 978 Bps              = 0 Mbps              
+                tx_packets_phy: 2
+                rx_packets_phy: 2
+                  tx_bytes_phy: 497 Bps              = 0 Mbps              
+                  rx_bytes_phy: 497 Bps              = 0 Mbps              
+              tx_multicast_phy: 2
+              rx_multicast_phy: 2
+       rx_128_to_255_bytes_phy: 1
+       rx_256_to_511_bytes_phy: 1
+         rx_corrected_bits_phy: 2
+             rx_err_lane_2_phy: 2
+                rx_prio0_bytes: 497 Bps              = 0 Mbps              
+              rx_prio0_packets: 2
+                tx_prio0_bytes: 497 Bps              = 0 Mbps              
+              tx_prio0_packets: 2
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 2                    Tran/sec = 100.00%
+--------
+       rx_steer_missed_packets: 2
+    rx_vport_multicast_packets: 2
+      rx_vport_multicast_bytes: 124 Bps              = 0 Mbps              
+                tx_packets_phy: 1
+                rx_packets_phy: 1
+                  tx_bytes_phy: 66 Bps               = 0 Mbps              
+                  rx_bytes_phy: 66 Bps               = 0 Mbps              
+              tx_multicast_phy: 1
+              rx_multicast_phy: 1
+        rx_65_to_127_bytes_phy: 1
+                rx_prio0_bytes: 66 Bps               = 0 Mbps              
+              rx_prio0_packets: 1
+                tx_prio0_bytes: 66 Bps               = 0 Mbps              
+              tx_prio0_packets: 1
+                          UP 0: 0                    Mbps = 100.00%
+                          UP 0: 1                    Tran/sec = 100.00%
+--------

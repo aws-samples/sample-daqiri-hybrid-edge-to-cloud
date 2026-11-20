@@ -1,0 +1,645 @@
+{
+  "engine": "strands-decider",
+  "checkpoint": "StrandsAgents/strands-decider-2B-qwen3.5-v1-2610",
+  "device": "cuda",
+  "gate": 0.448,
+  "windows": 40,
+  "model_load_s": 26.0,
+  "latency_ms": {
+    "p50": 90.6,
+    "p95": 92.3,
+    "max": 92.6
+  },
+  "escalation_rate": 0.25,
+  "triage_accuracy": 1.0,
+  "known_decided_locally_correctly": 1.0,
+  "novel_escalated": 1.0,
+  "rows": [
+    {
+      "window": 0,
+      "ground_truth": 4,
+      "novel": true,
+      "peaks": [
+        0.271,
+        0.664,
+        0.719
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.3912,
+      "p_match": 0.3835,
+      "decision": "escalate",
+      "correct": true,
+      "latency_ms": 92.3
+    },
+    {
+      "window": 1,
+      "ground_truth": 4,
+      "novel": true,
+      "peaks": [
+        0.268,
+        0.658,
+        0.717
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.3684,
+      "p_match": 0.3761,
+      "decision": "escalate",
+      "correct": true,
+      "latency_ms": 89.6
+    },
+    {
+      "window": 2,
+      "ground_truth": 2,
+      "novel": false,
+      "peaks": [
+        0.799,
+        0.893
+      ],
+      "choice": "signature-C",
+      "choice_confidence": 0.5864,
+      "p_match": 0.7917,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 92.3
+    },
+    {
+      "window": 3,
+      "ground_truth": 2,
+      "novel": false,
+      "peaks": [
+        0.797,
+        0.898
+      ],
+      "choice": "signature-C",
+      "choice_confidence": 0.5774,
+      "p_match": 0.7785,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 89.9
+    },
+    {
+      "window": 4,
+      "ground_truth": 0,
+      "novel": false,
+      "peaks": [
+        0.102,
+        0.18
+      ],
+      "choice": "signature-A",
+      "choice_confidence": 0.7128,
+      "p_match": 0.771,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.1
+    },
+    {
+      "window": 5,
+      "ground_truth": 0,
+      "novel": false,
+      "peaks": [
+        0.098,
+        0.18
+      ],
+      "choice": "signature-A",
+      "choice_confidence": 0.6515,
+      "p_match": 0.7342,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.4
+    },
+    {
+      "window": 6,
+      "ground_truth": 2,
+      "novel": false,
+      "peaks": [
+        0.801,
+        0.896
+      ],
+      "choice": "signature-C",
+      "choice_confidence": 0.4947,
+      "p_match": 0.7478,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.3
+    },
+    {
+      "window": 7,
+      "ground_truth": 2,
+      "novel": false,
+      "peaks": [
+        0.799,
+        0.898
+      ],
+      "choice": "signature-C",
+      "choice_confidence": 0.5813,
+      "p_match": 0.7968,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.3
+    },
+    {
+      "window": 8,
+      "ground_truth": 1,
+      "novel": false,
+      "peaks": [
+        0.385,
+        0.498,
+        0.619
+      ],
+      "choice": "signature-B",
+      "choice_confidence": 0.8416,
+      "p_match": 0.8345,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 91.3
+    },
+    {
+      "window": 9,
+      "ground_truth": 4,
+      "novel": true,
+      "peaks": [
+        0.268,
+        0.66,
+        0.719
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.3981,
+      "p_match": 0.3822,
+      "decision": "escalate",
+      "correct": true,
+      "latency_ms": 90.2
+    },
+    {
+      "window": 10,
+      "ground_truth": 0,
+      "novel": false,
+      "peaks": [
+        0.098,
+        0.178
+      ],
+      "choice": "signature-A",
+      "choice_confidence": 0.6292,
+      "p_match": 0.7021,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.8
+    },
+    {
+      "window": 11,
+      "ground_truth": 0,
+      "novel": false,
+      "peaks": [
+        0.104,
+        0.182
+      ],
+      "choice": "signature-A",
+      "choice_confidence": 0.6383,
+      "p_match": 0.6314,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.4
+    },
+    {
+      "window": 12,
+      "ground_truth": 1,
+      "novel": false,
+      "peaks": [
+        0.377,
+        0.496,
+        0.619
+      ],
+      "choice": "signature-B",
+      "choice_confidence": 0.8414,
+      "p_match": 0.8158,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.8
+    },
+    {
+      "window": 13,
+      "ground_truth": 0,
+      "novel": false,
+      "peaks": [
+        0.098,
+        0.178
+      ],
+      "choice": "signature-A",
+      "choice_confidence": 0.6292,
+      "p_match": 0.7021,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.6
+    },
+    {
+      "window": 14,
+      "ground_truth": 4,
+      "novel": true,
+      "peaks": [
+        0.27,
+        0.664,
+        0.713
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.3847,
+      "p_match": 0.3881,
+      "decision": "escalate",
+      "correct": true,
+      "latency_ms": 90.8
+    },
+    {
+      "window": 15,
+      "ground_truth": 2,
+      "novel": false,
+      "peaks": [
+        0.797,
+        0.895
+      ],
+      "choice": "signature-C",
+      "choice_confidence": 0.5674,
+      "p_match": 0.778,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.3
+    },
+    {
+      "window": 16,
+      "ground_truth": 1,
+      "novel": false,
+      "peaks": [
+        0.379,
+        0.496,
+        0.617
+      ],
+      "choice": "signature-B",
+      "choice_confidence": 0.8543,
+      "p_match": 0.8282,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 91.1
+    },
+    {
+      "window": 17,
+      "ground_truth": 0,
+      "novel": false,
+      "peaks": [
+        0.102,
+        0.178
+      ],
+      "choice": "signature-A",
+      "choice_confidence": 0.6908,
+      "p_match": 0.7441,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 91.2
+    },
+    {
+      "window": 18,
+      "ground_truth": 3,
+      "novel": false,
+      "peaks": [
+        0.148,
+        0.5,
+        0.85
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.8606,
+      "p_match": 0.841,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 91.1
+    },
+    {
+      "window": 19,
+      "ground_truth": 3,
+      "novel": false,
+      "peaks": [
+        0.146,
+        0.498,
+        0.85
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.8455,
+      "p_match": 0.8143,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.7
+    },
+    {
+      "window": 20,
+      "ground_truth": 0,
+      "novel": false,
+      "peaks": [
+        0.1,
+        0.178
+      ],
+      "choice": "signature-A",
+      "choice_confidence": 0.7114,
+      "p_match": 0.7718,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 89.9
+    },
+    {
+      "window": 21,
+      "ground_truth": 2,
+      "novel": false,
+      "peaks": [
+        0.799,
+        0.9
+      ],
+      "choice": "signature-C",
+      "choice_confidence": 0.5431,
+      "p_match": 0.8107,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 92.6
+    },
+    {
+      "window": 22,
+      "ground_truth": 1,
+      "novel": false,
+      "peaks": [
+        0.377,
+        0.496,
+        0.619
+      ],
+      "choice": "signature-B",
+      "choice_confidence": 0.8414,
+      "p_match": 0.8158,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 91.2
+    },
+    {
+      "window": 23,
+      "ground_truth": 3,
+      "novel": false,
+      "peaks": [
+        0.152,
+        0.5,
+        0.848
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.8247,
+      "p_match": 0.7786,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 92.0
+    },
+    {
+      "window": 24,
+      "ground_truth": 4,
+      "novel": true,
+      "peaks": [
+        0.271,
+        0.66,
+        0.715
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.3759,
+      "p_match": 0.3886,
+      "decision": "escalate",
+      "correct": true,
+      "latency_ms": 89.2
+    },
+    {
+      "window": 25,
+      "ground_truth": 4,
+      "novel": true,
+      "peaks": [
+        0.271,
+        0.662,
+        0.717
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.3749,
+      "p_match": 0.388,
+      "decision": "escalate",
+      "correct": true,
+      "latency_ms": 90.2
+    },
+    {
+      "window": 26,
+      "ground_truth": 4,
+      "novel": true,
+      "peaks": [
+        0.271,
+        0.656,
+        0.719
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.3636,
+      "p_match": 0.389,
+      "decision": "escalate",
+      "correct": true,
+      "latency_ms": 91.9
+    },
+    {
+      "window": 27,
+      "ground_truth": 3,
+      "novel": false,
+      "peaks": [
+        0.15,
+        0.5,
+        0.846
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.8207,
+      "p_match": 0.7938,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.9
+    },
+    {
+      "window": 28,
+      "ground_truth": 1,
+      "novel": false,
+      "peaks": [
+        0.381,
+        0.496,
+        0.619
+      ],
+      "choice": "signature-B",
+      "choice_confidence": 0.8537,
+      "p_match": 0.8449,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.3
+    },
+    {
+      "window": 29,
+      "ground_truth": 3,
+      "novel": false,
+      "peaks": [
+        0.15,
+        0.498,
+        0.846
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.8315,
+      "p_match": 0.7759,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.2
+    },
+    {
+      "window": 30,
+      "ground_truth": 4,
+      "novel": true,
+      "peaks": [
+        0.273,
+        0.662,
+        0.715
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.3612,
+      "p_match": 0.3798,
+      "decision": "escalate",
+      "correct": true,
+      "latency_ms": 90.3
+    },
+    {
+      "window": 31,
+      "ground_truth": 2,
+      "novel": false,
+      "peaks": [
+        0.797,
+        0.896
+      ],
+      "choice": "signature-C",
+      "choice_confidence": 0.5674,
+      "p_match": 0.7771,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 89.6
+    },
+    {
+      "window": 32,
+      "ground_truth": 1,
+      "novel": false,
+      "peaks": [
+        0.383,
+        0.5,
+        0.621
+      ],
+      "choice": "signature-B",
+      "choice_confidence": 0.8499,
+      "p_match": 0.838,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 91.7
+    },
+    {
+      "window": 33,
+      "ground_truth": 3,
+      "novel": false,
+      "peaks": [
+        0.152,
+        0.502,
+        0.85
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.8527,
+      "p_match": 0.8272,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 91.8
+    },
+    {
+      "window": 34,
+      "ground_truth": 4,
+      "novel": true,
+      "peaks": [
+        0.266,
+        0.662,
+        0.719
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.3915,
+      "p_match": 0.378,
+      "decision": "escalate",
+      "correct": true,
+      "latency_ms": 90.5
+    },
+    {
+      "window": 35,
+      "ground_truth": 4,
+      "novel": true,
+      "peaks": [
+        0.273,
+        0.662,
+        0.719
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.365,
+      "p_match": 0.3802,
+      "decision": "escalate",
+      "correct": true,
+      "latency_ms": 91.1
+    },
+    {
+      "window": 36,
+      "ground_truth": 1,
+      "novel": false,
+      "peaks": [
+        0.379,
+        0.498,
+        0.619
+      ],
+      "choice": "signature-B",
+      "choice_confidence": 0.8528,
+      "p_match": 0.8315,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 91.0
+    },
+    {
+      "window": 37,
+      "ground_truth": 0,
+      "novel": false,
+      "peaks": [
+        0.098,
+        0.182
+      ],
+      "choice": "signature-A",
+      "choice_confidence": 0.6073,
+      "p_match": 0.6128,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 89.9
+    },
+    {
+      "window": 38,
+      "ground_truth": 3,
+      "novel": false,
+      "peaks": [
+        0.15,
+        0.496,
+        0.85
+      ],
+      "choice": "signature-D",
+      "choice_confidence": 0.8659,
+      "p_match": 0.8366,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 90.3
+    },
+    {
+      "window": 39,
+      "ground_truth": 1,
+      "novel": false,
+      "peaks": [
+        0.377,
+        0.498,
+        0.623
+      ],
+      "choice": "signature-B",
+      "choice_confidence": 0.8837,
+      "p_match": 0.8186,
+      "decision": "local",
+      "correct": true,
+      "latency_ms": 91.1
+    }
+  ],
+  "note": "synthetic spectra; the Decider sees detected peaks as text"
+}
